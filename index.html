@@ -4,45 +4,46 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lịch trình Vũng Tàu 01/01 – 03/01/2027 — Helen Hotel &amp; Apartment</title>
-  <meta name="description" content="Lịch trình du lịch Vũng Tàu 01/01 – 03/01/2027 (Tết Dương lịch) lưu trú tại Helen Hotel &amp; Apartment (Khu biệt thự Á Châu, P.2): đến 10:00, nhận phòng 13:00, tối ăn lẩu cá đuối 66, bình minh T7 02/01 và các quán >4.0 sao.">
+  <meta name="description" content="Lịch trình du lịch Vũng Tàu 01/01 – 03/01/2027 cho 2 người, kinh phí vừa phải (~1,4 – 2,1 triệu ăn &amp; café), lưu trú tại Helen Hotel &amp; Apartment (Khu Á Châu, P.2).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-canvas: #F7FAFB;
+      --bg-canvas: #EEF4F7;
       --bg-surface: #FFFFFF;
-      --bg-tint: #EBF3F6;
+      --bg-tint: #E2EEF3;
+      --bg-loc: #F4F9FB;
       --ink-primary: #0F2634;
-      --ink-secondary: #425B6B;
+      --ink-heading: #0B1F2B;
+      --ink-secondary: #405968;
       --accent-sea: #0B6E8C;
       --accent-sea-hover: #08556D;
+      --accent-sea-soft: #E1F0F6;
+      --accent-sea-border: #9AC5D6;
+      --accent-sun-solid: #B45309;
       --accent-sun-bg: #FEF6EB;
-      --accent-sun-border: #D98A2B;
-      --accent-sun-ink: #8C4706;
-      --ok-bg: #E9F6F0;
-      --ok-ink: #135D43;
-      --warn-bg: #FDF2F0;
-      --warn-ink: #8F2C1E;
-      --border-subtle: #D5E2E8;
-      --border-strong: #B5CBD6;
+      --accent-sun-border: #DC9843;
+      --accent-sun-ink: #8A4505;
+      --ok-bg: #E6F5EE;
+      --ok-ink: #125940;
+      --live-solid: #0F7A52;
+      --live-bg: #E8F7F1;
+      --live-border: #6FC4A6;
+      --live-ink: #0B593C;
+      --warn-bg: #FCEEEB;
+      --warn-ink: #8F2B1D;
+      --border-subtle: #C8DBE4;
+      --border-strong: #9EBAC8;
 
       --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
       --font-body: 'Be Vietnam Pro', 'Segoe UI', system-ui, -apple-system, sans-serif;
 
       --radius-sm: 4px;
-      --radius-md: 8px;
-      --container-max: 1120px;
-      --space-1: 0.25rem;
-      --space-2: 0.5rem;
-      --space-3: 0.75rem;
-      --space-4: 1rem;
-      --space-5: 1.25rem;
-      --space-6: 1.5rem;
-      --space-8: 2rem;
-      --space-10: 2.5rem;
-      --space-12: 3rem;
-      --space-16: 4rem;
+      --radius-md: 6px;
+      --radius-lg: 8px;
+      --container-max: 1080px;
+      --topbar-h: 3.5rem;
     }
 
     *, *::before, *::after {
@@ -51,7 +52,7 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 4.75rem;
+      scroll-padding-top: 7.75rem;
       -webkit-text-size-adjust: 100%;
     }
 
@@ -59,7 +60,7 @@
       margin: 0;
       font-family: var(--font-body);
       font-size: 1rem;
-      line-height: 1.6;
+      line-height: 1.55;
       color: var(--ink-primary);
       background-color: var(--bg-canvas);
       overflow-x: hidden;
@@ -67,7 +68,7 @@
 
     h1, h2, h3 {
       margin: 0;
-      color: var(--ink-primary);
+      color: var(--ink-heading);
       text-wrap: balance;
     }
 
@@ -78,20 +79,20 @@
     }
 
     h1 {
-      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
       line-height: 1.12;
     }
 
     h2 {
-      font-size: clamp(1.5rem, 2.6vw, 2rem);
+      font-size: clamp(1.45rem, 2.8vw, 1.9rem);
       line-height: 1.22;
     }
 
     h3 {
       font-family: var(--font-body);
-      font-size: 1.0625rem;
-      font-weight: 600;
-      line-height: 1.38;
+      font-size: 1.125rem;
+      font-weight: 700;
+      line-height: 1.32;
     }
 
     p {
@@ -117,10 +118,10 @@
 
     .skip-link {
       position: absolute;
-      left: var(--space-4);
+      left: 1rem;
       top: -100%;
       z-index: 100;
-      padding: var(--space-3) var(--space-4);
+      padding: 0.75rem 1rem;
       background: var(--ink-primary);
       color: var(--bg-surface);
       font-weight: 600;
@@ -129,26 +130,18 @@
     }
 
     .skip-link:focus {
-      top: var(--space-4);
-    }
-
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
+      top: 1rem;
     }
 
     .wrap {
       width: 100%;
       max-width: var(--container-max);
       margin-inline: auto;
-      padding-inline: var(--space-5);
+      padding-inline: 1rem;
+    }
+
+    .print-only {
+      display: none;
     }
 
     /* Sticky Top Navigation */
@@ -158,22 +151,22 @@
       z-index: 40;
       background-color: var(--bg-surface);
       border-bottom: 1px solid var(--border-subtle);
+      height: var(--topbar-h);
     }
 
     .topbar-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-4);
-      min-height: 3.75rem;
-      padding-block: var(--space-2);
+      gap: 0.75rem;
+      height: 100%;
     }
 
     .brand {
       font-family: var(--font-display);
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       font-weight: 600;
-      color: var(--ink-primary);
+      color: var(--ink-heading);
       text-decoration: none;
       white-space: nowrap;
       flex-shrink: 0;
@@ -182,11 +175,11 @@
     .nav-group {
       display: flex;
       align-items: center;
-      gap: var(--space-2);
+      gap: 0.25rem;
       overflow-x: auto;
       scrollbar-width: none;
       -ms-overflow-style: none;
-      max-width: 100%;
+      min-width: 0;
     }
 
     .nav-group::-webkit-scrollbar {
@@ -196,10 +189,10 @@
     .nav-link {
       display: inline-flex;
       align-items: center;
-      min-height: 2.75rem;
-      padding-inline: var(--space-3);
+      min-height: 2.5rem;
+      padding-inline: 0.625rem;
       color: var(--ink-secondary);
-      font-size: 0.9375rem;
+      font-size: 0.875rem;
       font-weight: 500;
       text-decoration: none;
       white-space: nowrap;
@@ -216,9 +209,9 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: var(--space-2);
+      gap: 0.5rem;
       min-height: 2.75rem;
-      padding: var(--space-2) var(--space-4);
+      padding: 0.5rem 1rem;
       font-family: var(--font-body);
       font-size: 0.9375rem;
       font-weight: 600;
@@ -226,25 +219,13 @@
       text-decoration: none;
       white-space: nowrap;
       cursor: pointer;
-      border-radius: var(--radius-sm);
+      border-radius: var(--radius-md);
       border: 1px solid transparent;
       transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 80ms ease;
     }
 
     .btn:active {
       transform: translateY(1px);
-    }
-
-    .btn-primary {
-      background-color: var(--accent-sea);
-      color: var(--bg-surface);
-      border-color: var(--accent-sea);
-    }
-
-    .btn-primary:hover {
-      background-color: var(--accent-sea-hover);
-      border-color: var(--accent-sea-hover);
-      color: var(--bg-surface);
     }
 
     .btn-secondary {
@@ -259,97 +240,53 @@
     }
 
     .btn-compact {
-      min-height: 2.75rem;
-      padding: var(--space-2) var(--space-3);
-      font-size: 0.875rem;
+      min-height: 2.25rem;
+      padding: 0.375rem 0.75rem;
+      font-size: 0.8125rem;
+      flex-shrink: 0;
     }
 
-    /* Editorial Header Band */
-    @keyframes heroFade {
-      from {
-        opacity: 0;
-        transform: translateY(10px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .hero-band {
+    /* Compact Header */
+    .compact-head {
       background-color: var(--bg-surface);
       border-bottom: 1px solid var(--border-subtle);
-      padding-block: var(--space-10) var(--space-12);
+      padding-block: 1.125rem 1rem;
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-8);
-      align-items: start;
-      animation: heroFade 360ms ease-out both;
+    .compact-head h1 {
+      font-size: clamp(1.45rem, 3.2vw, 2rem);
+      line-height: 1.18;
     }
 
-    .hero-lead {
-      margin-top: var(--space-4);
-      font-size: 1.0625rem;
-      line-height: 1.65;
-      color: var(--ink-secondary);
-      max-width: 60ch;
-    }
-
-    .hero-actions {
+    .meta-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: var(--space-3);
-      margin-top: var(--space-6);
-    }
-
-    .dossier {
-      background-color: var(--bg-tint);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: var(--space-6);
-    }
-
-    .dossier-title {
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--ink-primary);
-      padding-bottom: var(--space-3);
-      border-bottom: 1px solid var(--border-strong);
-      margin-bottom: var(--space-4);
-    }
-
-    .dossier-list {
-      margin: 0;
-      display: grid;
-      gap: var(--space-3);
-    }
-
-    .dossier-row {
-      display: grid;
-      grid-template-columns: 8rem 1fr;
-      gap: var(--space-2) var(--space-4);
-      align-items: baseline;
-      font-size: 0.9375rem;
-    }
-
-    .dossier-row dt {
+      align-items: center;
+      gap: 0.375rem 1rem;
+      margin-top: 0.625rem;
+      font-size: 0.875rem;
       color: var(--ink-secondary);
-      font-weight: 500;
     }
 
-    .dossier-row dd {
-      margin: 0;
-      color: var(--ink-primary);
-      font-weight: 500;
+    .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
       font-variant-numeric: tabular-nums;
     }
 
-    /* Main Sections */
+    .meta-item a {
+      font-weight: 600;
+    }
+
+    .meta-dot {
+      color: var(--border-strong);
+      user-select: none;
+    }
+
+    /* Sections */
     .section {
-      padding-block: var(--space-12);
+      padding-block: 1.75rem;
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -359,53 +296,49 @@
 
     .section-head {
       display: grid;
-      gap: var(--space-2);
-      margin-bottom: var(--space-6);
+      gap: 0.25rem;
+      margin-bottom: 0.875rem;
     }
 
-    .section-desc {
-      color: var(--ink-secondary);
-      font-size: 0.975rem;
-      max-width: 68ch;
-    }
-
-    /* Interactive Filter Strip */
+    /* Sticky Day Switcher */
     .control-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-4);
-      padding: var(--space-4);
-      margin-bottom: var(--space-8);
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
+      position: sticky;
+      top: var(--topbar-h);
+      z-index: 30;
+      margin-inline: -1rem;
+      padding: 0.625rem 1rem;
+      margin-bottom: 1rem;
+      background-color: rgba(238, 244, 247, 0.96);
+      border-bottom: 1px solid var(--border-subtle);
+      backdrop-filter: blur(6px);
     }
 
     .filter-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-2);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.375rem;
     }
 
     .filter-btn {
       min-height: 2.75rem;
-      padding: var(--space-2) var(--space-4);
+      padding: 0.375rem 0.5rem;
       font-family: var(--font-body);
-      font-size: 0.9375rem;
-      font-weight: 500;
+      font-size: 0.875rem;
+      font-weight: 600;
+      line-height: 1.2;
       color: var(--ink-primary);
-      background-color: var(--bg-canvas);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-sm);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
       cursor: pointer;
+      white-space: nowrap;
+      text-align: center;
       transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
     }
 
     .filter-btn:hover {
       background-color: var(--bg-tint);
-      border-color: var(--border-strong);
+      border-color: var(--accent-sea);
     }
 
     .filter-btn[aria-pressed="true"] {
@@ -414,75 +347,201 @@
       color: var(--bg-surface);
     }
 
-    .toggle-btn {
+    .filter-btn.is-today-day {
+      position: relative;
+    }
+
+    .filter-btn.is-today-day::after {
+      content: "";
+      display: inline-block;
+      width: 0.45rem;
+      height: 0.45rem;
+      margin-left: 0.35rem;
+      vertical-align: middle;
+      border-radius: 999px;
+      background-color: var(--live-solid);
+    }
+
+    .filter-btn.is-today-day[aria-pressed="true"]::after {
+      background-color: #6EE7B7;
+    }
+
+    /* Compact Live Status & Time Preview Bar */
+    .live-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.375rem 0.625rem;
+      margin-top: 0.5rem;
+      padding-top: 0.45rem;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.8125rem;
+      color: var(--ink-secondary);
+    }
+
+    .live-status {
       display: inline-flex;
       align-items: center;
-      gap: var(--space-2);
-      min-height: 2.75rem;
-      padding: var(--space-2) var(--space-4);
-      font-family: var(--font-body);
-      font-size: 0.9rem;
+      gap: 0.4rem;
+      min-width: 0;
+      flex: 1 1 12rem;
       font-weight: 500;
-      color: var(--ink-primary);
-      background-color: var(--bg-surface);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .live-status-text {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .live-status strong {
+      color: var(--live-ink);
+      font-weight: 700;
+    }
+
+    .live-dot {
+      width: 0.5rem;
+      height: 0.5rem;
+      flex-shrink: 0;
+      border-radius: 999px;
+      background-color: var(--border-strong);
+    }
+
+    .live-dot.is-active {
+      background-color: var(--live-solid);
+      box-shadow: 0 0 0 3px rgba(15, 122, 82, 0.22);
+      animation: livePulse 1.8s ease-in-out infinite;
+    }
+
+    .live-dot.is-sim {
+      background-color: var(--accent-sea);
+      box-shadow: 0 0 0 3px rgba(11, 110, 140, 0.2);
+    }
+
+    @keyframes livePulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(0.86); opacity: 0.65; }
+    }
+
+    .live-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      flex-shrink: 0;
+    }
+
+    .live-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.125rem;
+      padding: 0.25rem 0.625rem;
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 600;
+      line-height: 1.2;
+      white-space: nowrap;
+      border-radius: var(--radius-md);
       border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
       cursor: pointer;
       transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
     }
 
-    .toggle-btn:hover {
-      background-color: var(--accent-sun-bg);
-      border-color: var(--accent-sun-border);
+    .live-chip:hover {
+      background-color: var(--bg-tint);
+      border-color: var(--accent-sea);
     }
 
-    .toggle-btn[aria-pressed="true"] {
-      background-color: var(--accent-sun-bg);
-      border-color: var(--accent-sun-border);
-      color: var(--accent-sun-ink);
-      font-weight: 600;
+    .live-chip[aria-expanded="true"] {
+      background-color: var(--accent-sea);
+      border-color: var(--accent-sea);
+      color: var(--bg-surface);
     }
 
-    .toggle-indicator {
-      width: 0.875rem;
-      height: 0.875rem;
-      border-radius: 2px;
-      border: 1.5px solid currentColor;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
+    .live-chip--go {
+      background-color: var(--live-solid);
+      border-color: var(--live-solid);
+      color: var(--bg-surface);
     }
 
-    .toggle-btn[aria-pressed="true"] .toggle-indicator::after {
-      content: "";
-      width: 0.45rem;
-      height: 0.45rem;
-      background-color: var(--accent-sun-ink);
-      border-radius: 1px;
+    .live-chip--go:hover {
+      background-color: var(--live-ink);
+      border-color: var(--live-ink);
+      color: var(--bg-surface);
     }
 
-    .live-note {
-      margin-bottom: var(--space-6);
-      padding: var(--space-3) var(--space-4);
-      background-color: var(--accent-sun-bg);
-      border-left: 3px solid var(--accent-sun-border);
-      color: var(--accent-sun-ink);
-      font-size: 0.9375rem;
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-    }
-
-    .live-note[hidden] {
+    .live-chip[hidden] {
       display: none;
     }
 
-    /* Timeline Days */
-    .day-section {
+    .live-sim {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 0.625rem;
+      margin-top: 0.45rem;
+      padding: 0.5rem 0.625rem;
       background-color: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
+      border: 1px solid var(--accent-sea-border);
       border-radius: var(--radius-md);
-      margin-bottom: var(--space-8);
-      overflow: hidden;
+      font-size: 0.8125rem;
+    }
+
+    .live-sim[hidden] {
+      display: none;
+    }
+
+    .sim-field {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-weight: 600;
+      color: var(--ink-heading);
+    }
+
+    .sim-field select,
+    .sim-field input[type="time"] {
+      min-height: 2.125rem;
+      padding: 0.2rem 0.45rem;
+      font-family: var(--font-body);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink-heading);
+      background-color: var(--bg-loc);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .holiday-note {
+      margin-bottom: 1.5rem;
+      padding: 0.75rem 1rem;
+      background-color: var(--accent-sun-bg);
+      border: 1px solid var(--accent-sun-border);
+      border-left: 4px solid var(--accent-sun-solid);
+      border-radius: var(--radius-md);
+      color: var(--accent-sun-ink);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .holiday-note strong {
+      color: #6B3302;
+    }
+
+    /* Day Sections & Card Timeline */
+    .day-section {
+      margin-bottom: 2.25rem;
+    }
+
+    .day-section:last-child {
+      margin-bottom: 0;
     }
 
     .day-section[hidden] {
@@ -490,76 +549,149 @@
     }
 
     .day-header {
-      padding: var(--space-6);
-      background-color: var(--bg-tint);
-      border-bottom: 1px solid var(--border-subtle);
+      background-color: var(--ink-primary);
+      color: var(--bg-surface);
+      border-radius: var(--radius-lg);
+      padding: 1rem 1.25rem;
+      margin-bottom: 0.875rem;
       display: grid;
-      gap: var(--space-2);
+      gap: 0.25rem;
     }
 
     .day-title {
       font-family: var(--font-display);
-      font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+      font-size: clamp(1.25rem, 2.5vw, 1.55rem);
       font-weight: 600;
       line-height: 1.25;
-      color: var(--ink-primary);
+      color: var(--bg-surface);
     }
 
     .day-route {
-      font-size: 0.9375rem;
-      color: var(--ink-secondary);
-      max-width: 72ch;
+      font-size: 0.875rem;
+      color: #D2E4EC;
+      max-width: 76ch;
     }
 
     .timeline {
       list-style: none;
       margin: 0;
       padding: 0;
+      display: grid;
+      gap: 0.75rem;
     }
 
     .stop {
+      position: relative;
       display: grid;
       grid-template-columns: 1fr;
-      gap: var(--space-2) var(--space-6);
-      padding: var(--space-5) var(--space-6);
-      border-bottom: 1px solid var(--border-subtle);
-      border-left: 4px solid transparent;
-    }
-
-    .stop:last-child {
-      border-bottom: 0;
+      gap: 0.625rem;
+      padding: 0.9375rem 1rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--accent-sea);
+      border-radius: var(--radius-lg);
     }
 
     .stop--hotel {
-      border-left-color: var(--accent-sea);
-      background-color: #F3F8FA;
+      border-left-color: var(--ink-primary);
+      background-color: #F7FAFC;
     }
 
     .stop--sunrise {
-      border-left-color: var(--accent-sun-border);
+      border-left-color: var(--accent-sun-solid);
       background-color: var(--accent-sun-bg);
+      border-color: var(--accent-sun-border);
     }
 
-    .stop--swapped {
-      border-left-color: var(--accent-sun-border);
-      background-color: var(--accent-sun-bg);
+    .stop.is-past {
+      opacity: 0.68;
+      transition: opacity 160ms ease;
     }
 
-    .stop-time {
-      font-size: 0.9375rem;
-      font-weight: 600;
-      color: var(--ink-primary);
+    .stop.is-past:hover,
+    .stop.is-past:focus-within {
+      opacity: 1;
+    }
+
+    .stop.is-now,
+    .stop--hotel.is-now,
+    .stop--sunrise.is-now {
+      opacity: 1;
+      background-color: var(--live-bg);
+      border-color: var(--live-border);
+      border-left-width: 5px;
+      border-left-color: var(--live-solid);
+      box-shadow: 0 0 0 2px rgba(15, 122, 82, 0.16);
+    }
+
+    .stop.is-now .stop-time-pill,
+    .stop--hotel.is-now .stop-time-pill,
+    .stop--sunrise.is-now .stop-time-pill {
+      background-color: var(--live-solid);
+      color: #FFFFFF;
+      gap: 0.4rem;
+    }
+
+    .stop.is-now .stop-time-pill::before {
+      content: "";
+      width: 0.45rem;
+      height: 0.45rem;
+      border-radius: 999px;
+      background-color: #FFFFFF;
+      flex-shrink: 0;
+      animation: livePulse 1.6s ease-in-out infinite;
+    }
+
+    .stop.is-now .stop-location,
+    .stop--sunrise.is-now .stop-location {
+      background-color: #FFFFFF;
+      border-color: #9ED8C2;
+    }
+
+    .stop.is-next.is-next-focus,
+    .stop--hotel.is-next.is-next-focus,
+    .stop--sunrise.is-next.is-next-focus {
+      opacity: 1;
+      background-color: #EFF8FC;
+      border-color: var(--accent-sea-border);
+      border-left-width: 5px;
+      border-left-color: var(--accent-sea);
+    }
+
+    /* Prominent Time Column */
+    .stop-rail {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.375rem 0.5rem;
+    }
+
+    .stop-time-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.3rem 0.65rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
+      border-radius: var(--radius-md);
+      background-color: var(--accent-sea);
+      color: var(--bg-surface);
     }
 
-    .stop--sunrise .stop-time {
-      color: var(--accent-sun-ink);
+    .stop--hotel .stop-time-pill {
+      background-color: var(--ink-primary);
+    }
+
+    .stop--sunrise .stop-time-pill {
+      background-color: var(--accent-sun-solid);
     }
 
     .stop-body {
       display: grid;
-      gap: var(--space-2);
+      gap: 0.55rem;
       min-width: 0;
     }
 
@@ -567,16 +699,16 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: var(--space-2) var(--space-3);
+      gap: 0.375rem 0.5rem;
     }
 
     .badge {
       display: inline-flex;
       align-items: center;
-      padding: 0.125rem var(--space-2);
-      font-size: 0.8125rem;
+      padding: 0.15rem 0.5rem;
+      font-size: 0.78rem;
       font-weight: 600;
-      line-height: 1.4;
+      line-height: 1.35;
       border-radius: var(--radius-sm);
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
@@ -584,17 +716,18 @@
 
     .badge-cat {
       background-color: var(--bg-tint);
-      color: var(--ink-secondary);
+      color: var(--ink-primary);
       border: 1px solid var(--border-subtle);
     }
 
     .badge-rating {
       background-color: var(--ok-bg);
       color: var(--ok-ink);
+      border: 1px solid #B5DCCB;
     }
 
     .badge-sun {
-      background-color: var(--bg-surface);
+      background-color: #FFF9EF;
       color: var(--accent-sun-ink);
       border: 1px solid var(--accent-sun-border);
     }
@@ -602,86 +735,284 @@
     .badge-warn {
       background-color: var(--warn-bg);
       color: var(--warn-ink);
+      border: 1px solid #E5B4AC;
     }
 
-    .stop-meta {
+    .badge-now {
+      background-color: var(--live-solid);
+      color: #FFFFFF;
+      border: 1px solid var(--live-solid);
+    }
+
+    .badge-next {
+      background-color: var(--accent-sea-soft);
+      color: #074C61;
+      border: 1px solid var(--accent-sea-border);
+    }
+
+    /* High-Visibility Location Bar */
+    .stop-location {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding: 0.6rem 0.75rem;
+      background-color: var(--bg-loc);
+      border: 1px solid #CFE0E9;
+      border-radius: var(--radius-md);
+    }
+
+    .stop--sunrise .stop-location {
+      background-color: #FFFDF8;
+      border-color: #E5C28E;
+    }
+
+    .loc-main {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.45rem;
+      min-width: 0;
+    }
+
+    .pin-icon {
+      width: 1rem;
+      height: 1rem;
+      margin-top: 0.2rem;
+      flex-shrink: 0;
+      color: var(--accent-sea);
+    }
+
+    .stop--sunrise .pin-icon {
+      color: var(--accent-sun-solid);
+    }
+
+    .loc-text {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--ink-heading);
+    }
+
+    .loc-sub {
+      display: block;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      margin-top: 0.1rem;
+    }
+
+    .loc-actions {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
-      gap: var(--space-2) var(--space-4);
-      font-size: 0.9rem;
-      color: var(--ink-secondary);
+      gap: 0.5rem;
+      flex-shrink: 0;
     }
 
-    .stop-address {
+    .map-btn,
+    .phone-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.3rem;
+      min-height: 2.5rem;
+      padding: 0.375rem 0.75rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      white-space: nowrap;
+      border-radius: var(--radius-md);
+      font-variant-numeric: tabular-nums;
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+
+    .map-btn {
+      background-color: var(--accent-sea-soft);
+      color: #074C61;
+      border: 1px solid var(--accent-sea-border);
+    }
+
+    .map-btn:hover {
+      background-color: #CCE5EF;
+      color: #053847;
+    }
+
+    .phone-btn {
+      background-color: #FEF3E2;
+      color: var(--accent-sun-ink);
+      border: 1px solid #E5B97B;
+    }
+
+    .phone-btn:hover {
+      background-color: #FCE6C5;
+      color: #6B3302;
+    }
+
+    /* Fact Chips (Hours / Price) */
+    .stop-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.375rem;
+    }
+
+    .fact-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.2rem 0.55rem;
+      font-size: 0.8125rem;
       font-weight: 500;
       color: var(--ink-primary);
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      font-variant-numeric: tabular-nums;
     }
 
     .stop-note {
-      font-size: 0.9375rem;
+      font-size: 0.92rem;
+      line-height: 1.55;
       color: var(--ink-secondary);
       max-width: 72ch;
     }
 
     .stop-backup {
-      margin-top: var(--space-1);
-      padding: var(--space-2) var(--space-3);
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      padding: 0.55rem 0.75rem;
       background-color: var(--bg-canvas);
-      border-left: 2px solid var(--border-strong);
+      border-left: 3px solid var(--border-strong);
       border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      font-size: 0.875rem;
+      font-size: 0.85rem;
+      line-height: 1.45;
       color: var(--ink-secondary);
-      max-width: 72ch;
     }
 
     .stop-backup strong {
-      color: var(--ink-primary);
+      color: var(--ink-heading);
+      font-size: 0.82rem;
     }
 
-    .stop-actions {
+    .backup-chips {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
-      gap: var(--space-4);
-      margin-top: var(--space-1);
+      gap: 0.375rem;
     }
 
-    .map-link {
+    .backup-jump {
       display: inline-flex;
       align-items: center;
-      min-height: 2.25rem;
-      font-size: 0.9rem;
+      gap: 0.3rem;
+      min-height: 2.125rem;
+      padding: 0.25rem 0.625rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      font-size: 0.8125rem;
       font-weight: 600;
+      line-height: 1.25;
       color: var(--accent-sea);
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 3px;
+      text-decoration: none;
+      font-variant-numeric: tabular-nums;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
     }
 
-    .map-link:hover {
+    .backup-jump:hover {
+      background-color: var(--accent-sea-soft);
+      border-color: var(--accent-sea);
       color: var(--accent-sea-hover);
     }
 
-    /* Tabs for Homestay Audit */
+    .backup-jump::after {
+      content: "→";
+      font-size: 0.85em;
+      opacity: 0.8;
+    }
+
+    /* Jump target highlight */
+    @keyframes targetPulse {
+      0% { box-shadow: 0 0 0 0 rgba(11, 110, 140, 0.35); }
+      70% { box-shadow: 0 0 0 6px rgba(11, 110, 140, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(11, 110, 140, 0); }
+    }
+
+    .is-target-highlight {
+      outline: 2px solid var(--accent-sea);
+      outline-offset: -2px;
+      animation: targetPulse 900ms ease-out 1;
+    }
+
+    tr.is-target-highlight td {
+      background-color: #E1F0F6 !important;
+      color: var(--ink-heading);
+    }
+
+    .cafe-card.is-target-highlight {
+      background-color: #F0F8FB;
+      border-color: var(--accent-sea);
+    }
+
+    .stop.is-target-highlight {
+      outline-offset: 0;
+    }
+
+    /* Floating Return Pill */
+    .return-pill {
+      position: fixed;
+      left: 50%;
+      bottom: max(1rem, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      z-index: 60;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      min-height: 2.75rem;
+      padding: 0.5rem 1.125rem;
+      background-color: var(--ink-primary);
+      color: var(--bg-surface);
+      border: 1px solid var(--ink-heading);
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      line-height: 1.2;
+      white-space: nowrap;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(11, 31, 43, 0.24);
+      transition: background-color 140ms ease, transform 100ms ease;
+    }
+
+    .return-pill:hover {
+      background-color: var(--accent-sea);
+      border-color: var(--accent-sea);
+    }
+
+    .return-pill:active {
+      transform: translateX(-50%) translateY(1px);
+    }
+
+    .return-pill[hidden] {
+      display: none;
+    }
+
+    /* Tabs & Responsive Tables */
     .tablist {
       display: flex;
       flex-wrap: wrap;
-      gap: var(--space-2);
+      gap: 0.375rem;
       border-bottom: 1px solid var(--border-strong);
-      margin-bottom: var(--space-6);
+      margin-bottom: 1rem;
     }
 
     .tab-btn {
       min-height: 2.75rem;
-      padding: var(--space-3) var(--space-4);
+      padding: 0.625rem 0.9rem;
       font-family: var(--font-body);
-      font-size: 0.9375rem;
+      font-size: 0.9rem;
       font-weight: 500;
       color: var(--ink-secondary);
       background-color: transparent;
       border: 0;
-      border-bottom: 2px solid transparent;
+      border-bottom: 2.5px solid transparent;
       margin-bottom: -1px;
       cursor: pointer;
       transition: color 140ms ease, border-color 140ms ease, background-color 140ms ease;
@@ -694,7 +1025,7 @@
 
     .tab-btn[aria-selected="true"] {
       color: var(--accent-sea);
-      font-weight: 600;
+      font-weight: 700;
       border-bottom-color: var(--accent-sea);
     }
 
@@ -704,31 +1035,30 @@
 
     .table-wrap {
       width: 100%;
-      overflow-x: auto;
       background-color: var(--bg-surface);
       border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.9375rem;
-      min-width: 620px;
+      font-size: 0.9rem;
     }
 
     thead th {
       text-align: left;
       font-weight: 600;
-      color: var(--ink-primary);
+      color: var(--ink-heading);
       background-color: var(--bg-tint);
-      padding: var(--space-3) var(--space-4);
+      padding: 0.7rem 0.875rem;
       border-bottom: 1px solid var(--border-strong);
       white-space: nowrap;
     }
 
     tbody td {
-      padding: var(--space-3) var(--space-4);
+      padding: 0.7rem 0.875rem;
       border-bottom: 1px solid var(--border-subtle);
       vertical-align: top;
       color: var(--ink-secondary);
@@ -739,7 +1069,7 @@
     }
 
     tbody td strong {
-      color: var(--ink-primary);
+      color: var(--ink-heading);
       font-weight: 600;
     }
 
@@ -748,38 +1078,58 @@
       white-space: nowrap;
     }
 
+    .map-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent-sea);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      white-space: nowrap;
+    }
+
+    .map-link:hover {
+      color: var(--accent-sea-hover);
+    }
+
     /* Cafe Grid */
     .cafe-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: var(--space-4);
+      gap: 0.875rem;
     }
 
     .cafe-card {
       background-color: var(--bg-surface);
       border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: var(--space-5);
+      border-radius: var(--radius-lg);
+      padding: 1rem 1.125rem;
       display: flex;
       flex-direction: column;
-      gap: var(--space-2);
+      gap: 0.5rem;
     }
 
     .cafe-card-head {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
-      gap: var(--space-3);
+      gap: 0.5rem;
     }
 
     .cafe-info {
-      font-size: 0.9rem;
-      color: var(--ink-primary);
-      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 0.375rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--ink-heading);
     }
 
     .cafe-desc {
-      font-size: 0.9375rem;
+      font-size: 0.9rem;
       color: var(--ink-secondary);
       flex: 1;
     }
@@ -788,21 +1138,22 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-3);
-      padding-top: var(--space-3);
-      margin-top: var(--space-1);
+      gap: 0.5rem;
+      padding-top: 0.625rem;
+      margin-top: 0.125rem;
       border-top: 1px solid var(--border-subtle);
-      font-size: 0.875rem;
-      color: var(--ink-secondary);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink-primary);
       font-variant-numeric: tabular-nums;
     }
 
-    /* Interactive Checklist */
+    /* Checklist */
     .checklist-panel {
       background-color: var(--bg-surface);
       border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: var(--space-6);
+      border-radius: var(--radius-lg);
+      padding: 1.125rem;
     }
 
     .checklist-toolbar {
@@ -810,16 +1161,16 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-3);
-      padding-bottom: var(--space-4);
-      margin-bottom: var(--space-4);
+      gap: 0.5rem;
+      padding-bottom: 0.75rem;
+      margin-bottom: 0.75rem;
       border-bottom: 1px solid var(--border-subtle);
     }
 
     .progress-text {
       font-size: 0.9375rem;
-      font-weight: 600;
-      color: var(--ink-primary);
+      font-weight: 700;
+      color: var(--ink-heading);
       font-variant-numeric: tabular-nums;
     }
 
@@ -828,17 +1179,17 @@
       margin: 0;
       padding: 0;
       display: grid;
-      gap: var(--space-3);
+      gap: 0.5rem;
     }
 
     .check-item {
       display: flex;
       align-items: flex-start;
-      gap: var(--space-3);
-      padding: var(--space-3);
+      gap: 0.75rem;
+      padding: 0.75rem;
       border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-sm);
-      background-color: var(--bg-canvas);
+      border-radius: var(--radius-md);
+      background-color: var(--bg-loc);
       cursor: pointer;
       transition: background-color 140ms ease, border-color 140ms ease;
     }
@@ -851,7 +1202,7 @@
     .check-item input[type="checkbox"] {
       width: 1.25rem;
       height: 1.25rem;
-      margin: 0.15rem 0 0;
+      margin: 0.1rem 0 0;
       accent-color: var(--accent-sea);
       cursor: pointer;
       flex-shrink: 0;
@@ -859,7 +1210,7 @@
 
     .check-item label {
       cursor: pointer;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       color: var(--ink-primary);
       line-height: 1.5;
       flex: 1;
@@ -880,8 +1231,8 @@
     .footer {
       background-color: var(--bg-surface);
       border-top: 1px solid var(--border-subtle);
-      padding-block: var(--space-8);
-      font-size: 0.875rem;
+      padding-block: 1.75rem;
+      font-size: 0.85rem;
       color: var(--ink-secondary);
     }
 
@@ -889,79 +1240,166 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: var(--space-4);
+      gap: 0.75rem;
       align-items: baseline;
     }
 
-    /* Responsive */
+    /* Responsive Mobile Stacked Tables (Screen Only) */
+    @media screen and (max-width: 719px) {
+      .table-wrap {
+        background-color: transparent;
+        border: 0;
+        border-radius: 0;
+      }
+
+      table, tbody, tr, td {
+        display: block;
+        width: 100%;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tbody {
+        display: grid;
+        gap: 0.625rem;
+      }
+
+      tbody tr {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-lg);
+        padding: 0.75rem 0.875rem;
+        display: grid;
+        gap: 0.4rem;
+      }
+
+      tbody td {
+        display: grid;
+        grid-template-columns: 6.5rem 1fr;
+        gap: 0.5rem;
+        align-items: start;
+        padding: 0;
+        border: 0;
+        font-size: 0.875rem;
+      }
+
+      tbody td::before {
+        content: attr(data-label);
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--ink-secondary);
+      }
+
+      .td-num {
+        white-space: normal;
+      }
+
+      tbody td:last-child {
+        padding-top: 0.35rem;
+        margin-top: 0.125rem;
+        border-top: 1px solid var(--border-subtle);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-link {
+        padding-inline: 0.45rem;
+        font-size: 0.8125rem;
+      }
+
+      .brand {
+        font-size: 1.05rem;
+      }
+
+      .filter-btn {
+        font-size: 0.78rem;
+        padding: 0.375rem 0.25rem;
+      }
+
+      .meta-dot {
+        display: none;
+      }
+
+      .meta-strip {
+        gap: 0.3rem 0.875rem;
+        font-size: 0.82rem;
+      }
+
+      .loc-actions .map-btn,
+      .loc-actions .phone-btn {
+        flex: 1 1 auto;
+      }
+    }
+
     @media (min-width: 640px) {
       .wrap {
-        padding-inline: var(--space-6);
+        padding-inline: 1.5rem;
+      }
+
+      .control-strip {
+        margin-inline: 0;
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-lg);
       }
 
       .cafe-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
-      .stop {
-        grid-template-columns: 8.5rem 1fr;
-        align-items: start;
-      }
-
-      .stop-time {
-        padding-top: 0.1rem;
+      .stop-location {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
       }
     }
 
-    @media (min-width: 900px) {
-      .hero-grid {
-        grid-template-columns: 1.45fr 1fr;
-        gap: var(--space-10);
-        align-items: center;
+    @media (min-width: 768px) {
+      .stop {
+        grid-template-columns: 9.75rem 1fr;
+        gap: 1.25rem;
+        padding: 1.125rem 1.25rem;
       }
 
+      .stop-rail {
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        padding-top: 0.125rem;
+      }
+
+      .stop-time-pill {
+        width: 100%;
+        font-size: 0.9375rem;
+        padding: 0.45rem 0.5rem;
+      }
+
+      .stop-rail::after {
+        content: "";
+        flex: 1;
+        width: 2px;
+        min-height: 1.25rem;
+        margin: 0.5rem auto 0;
+        background-color: var(--border-subtle);
+        border-radius: 1px;
+      }
+
+      .stop:last-child .stop-rail::after {
+        display: none;
+      }
+    }
+
+    @media (min-width: 960px) {
       .cafe-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
       }
     }
 
-    @media (max-width: 480px) {
-      .wrap {
-        padding-inline: var(--space-4);
-      }
-
-      .dossier-row {
-        grid-template-columns: 1fr;
-        gap: 0.125rem;
-      }
-
-      .hero-actions .btn {
-        width: 100%;
-      }
-
-      .control-strip {
-        padding: var(--space-3);
-      }
-
-      .stop {
-        padding: var(--space-4);
-      }
-
-      .day-header {
-        padding: var(--space-4);
-      }
-
-      .checklist-panel {
-        padding: var(--space-4);
-      }
-    }
-
     /* Reduced Motion */
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
+      html { scroll-behavior: auto; }
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
@@ -969,11 +1407,7 @@
       }
     }
 
-    .print-only {
-      display: none;
-    }
-
-    /* Print */
+    /* Print / Save as PDF — keeps all clickable Google Maps & tel: links */
     @media print {
       @page {
         margin: 10mm;
@@ -982,41 +1416,81 @@
       body {
         background: #FFFFFF;
         color: #000000;
-        font-size: 9.5pt;
+        font-size: 9pt;
       }
 
       .topbar,
       .control-strip,
-      .hero-actions,
+      .live-bar,
+      .live-sim,
+      .badge-now,
+      .badge-next,
       .print-hide,
       .skip-link,
       .tablist {
         display: none !important;
       }
 
+      .stop.is-past {
+        opacity: 1 !important;
+      }
+
+      .stop.is-now,
+      .stop.is-next.is-next-focus {
+        box-shadow: none !important;
+      }
+
+      .stop.is-now .stop-time-pill::before {
+        display: none !important;
+      }
+
       .print-only {
         display: block;
-        margin: 12pt 0 6pt;
+        margin: 12pt 0 5pt;
         font-family: var(--font-body);
         font-size: 10.5pt;
         font-weight: 700;
         color: #0F2634;
       }
 
+      .badge,
+      .stop-time-pill,
+      .day-header,
+      .stop--sunrise,
+      .stop--hotel,
+      .stop-location,
+      .holiday-note,
+      .map-btn,
+      .phone-btn {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .map-btn,
+      .phone-btn,
       .map-link {
         display: inline-flex;
         min-height: auto;
-        font-size: 8.5pt;
-        color: #0B6E8C;
+        font-size: 8pt;
+        padding: 2pt 5pt;
         text-decoration: underline;
       }
 
-      .badge,
-      .stop--sunrise,
-      .stop--hotel,
-      .live-note {
-        print-color-adjust: exact;
-        -webkit-print-color-adjust: exact;
+      .map-link {
+        padding: 0;
+        color: #0B6E8C;
+      }
+
+      .backup-jump {
+        min-height: auto;
+        padding: 1pt 4pt;
+        font-size: 7.5pt;
+        border-color: #9EBAC8;
+        text-decoration: none;
+      }
+
+      .backup-jump::after {
+        display: none;
       }
 
       .day-section[hidden],
@@ -1025,40 +1499,46 @@
       }
 
       .section {
-        padding-block: 14pt;
+        padding-block: 12pt;
         border-bottom: 1pt solid #CCCCCC;
       }
 
-      .day-section,
-      .table-wrap {
-        border-color: #CCCCCC;
+      .stop {
+        grid-template-columns: 82pt 1fr;
+        gap: 10pt;
+        padding: 7pt 9pt;
+        break-inside: avoid;
+      }
+
+      .stop-rail::after {
+        display: none;
+      }
+
+      .stop-location {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
       }
 
       .table-wrap {
         overflow: visible;
+        border-color: #CCCCCC;
       }
 
       table {
         min-width: 0;
-        font-size: 8.2pt;
+        font-size: 8pt;
       }
 
       thead th,
       tbody td {
-        padding: 5pt 6pt;
+        padding: 4.5pt 5.5pt;
       }
 
       .cafe-card,
-      .dossier,
       .checklist-panel,
       tr {
         border-color: #CCCCCC;
-        break-inside: avoid;
-      }
-
-      .stop {
-        grid-template-columns: 76pt 1fr;
-        padding: 7pt 10pt;
         break-inside: avoid;
       }
 
@@ -1071,66 +1551,42 @@
 <body>
   <a class="skip-link" href="#lich-trinh">Chuyển tới lịch trình</a>
 
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/>
+      <circle cx="12" cy="10" r="3"/>
+    </symbol>
+    <symbol id="ic-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/>
+    </symbol>
+  </svg>
+
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="#dau-trang">Vũng Tàu 3N2Đ</a>
       <nav class="nav-group" aria-label="Điều hướng chính">
         <a class="nav-link" href="#lich-trinh">Lịch trình</a>
-        <a class="nav-link" href="#quan-homestay">Quán local</a>
+        <a class="nav-link" href="#quan-local">Quán local</a>
         <a class="nav-link" href="#cafe-bien">Café biển</a>
         <a class="nav-link" href="#chuan-bi">Chuẩn bị</a>
-        <button type="button" class="btn btn-secondary btn-compact" id="print-btn">In / Lưu PDF</button>
+        <button type="button" class="btn btn-secondary btn-compact" id="print-btn">In / PDF</button>
       </nav>
     </div>
   </header>
 
   <main id="dau-trang">
-    <section class="hero-band">
-      <div class="wrap hero-grid">
-        <div>
-          <h1>Lịch trình Vũng Tàu 3 ngày 2 đêm</h1>
-          <p class="hero-lead">
-            Chuyến đi Vũng Tàu cho 2 người dịp Tết Dương lịch từ 01/01 đến 03/01/2027 (Thứ Sáu đến Chủ Nhật), lưu trú tại Helen Hotel &amp; Apartment (Khu biệt thự Á Châu, P.2). Toàn bộ quán ăn và café đều chọn theo tiêu chí kinh phí vừa phải, local hay ăn và đạt trên 4.0 sao Google Maps.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="https://maps.app.goo.gl/kKQkDDn4fp13fkyy9" target="_blank" rel="noopener noreferrer">Mở Helen Hotel trên Maps</a>
-            <a class="btn btn-secondary" href="#chuan-bi">Xem checklist chuẩn bị</a>
-          </div>
+    <section class="compact-head">
+      <div class="wrap">
+        <h1>Lịch trình Vũng Tàu 01/01 – 03/01/2027</h1>
+        <div class="meta-strip">
+          <span class="meta-item">2 người (T6 – CN)</span>
+          <span class="meta-dot" aria-hidden="true">·</span>
+          <span class="meta-item"><a href="https://maps.app.goo.gl/kKQkDDn4fp13fkyy9" target="_blank" rel="noopener noreferrer">Helen Hotel &amp; Apartment (Khu Á Châu, P.2)</a></span>
+          <span class="meta-dot" aria-hidden="true">·</span>
+          <span class="meta-item">Ăn &amp; café: ~1,4 – 2,1tr / 2 người</span>
+          <span class="meta-dot" aria-hidden="true">·</span>
+          <span class="meta-item">Quán &gt;4.0★, café &lt;100k</span>
         </div>
-
-        <aside class="dossier" aria-label="Thông tin chuyến đi và mốc giờ">
-          <div class="dossier-title">Thông tin chuyến đi và mốc giờ chính</div>
-          <dl class="dossier-list">
-            <div class="dossier-row">
-              <dt>Thời gian</dt>
-              <dd>01/01 – 03/01/2027 (T6 – CN, Tết Dương lịch)</dd>
-            </div>
-            <div class="dossier-row">
-              <dt>Khách sạn</dt>
-              <dd><a href="https://maps.app.goo.gl/kKQkDDn4fp13fkyy9" target="_blank" rel="noopener noreferrer">Helen Hotel &amp; Apartment</a>, Lô H52–H53 Hoàng Trọng Mậu (Khu Á Châu), P.2</dd>
-            </div>
-            <div class="dossier-row">
-              <dt>Ngày 1 (01/01)</dt>
-              <dd>Đến 10:00, nhận phòng 13:00</dd>
-            </div>
-            <div class="dossier-row">
-              <dt>Bình minh</dt>
-              <dd>Sáng T7 02/01, khởi hành 05:25</dd>
-            </div>
-            <div class="dossier-row">
-              <dt>Trả phòng</dt>
-              <dd>CN 03/01 lúc 12:00</dd>
-            </div>
-            <div class="dossier-row">
-              <dt>Dự trù ăn &amp; café</dt>
-              <dd>~1,4 – 2,1 triệu / 2 người (~700k – 1,05tr / người)</dd>
-            </div>
-            <div class="dossier-row">
-              <dt>Tiêu chuẩn quán</dt>
-              <dd>Bình dân, café &lt;100k/ly, &gt;4.0★ Google Maps (không club/bar, không nhà hàng cao cấp)</dd>
-            </div>
-          </dl>
-        </aside>
       </div>
     </section>
 
@@ -1138,291 +1594,437 @@
       <div class="wrap">
         <div class="section-head">
           <h2>Lịch trình chi tiết theo ngày</h2>
-          <p class="section-desc">
-            Chọn từng ngày để tập trung xem nhanh trên điện thoại. Lịch đã tối ưu khoảng cách từ Helen Hotel &amp; Apartment (Khu Á Châu, P.2) — rất gần Đồi Con Heo, Mũi Nghinh Phong, Cô Bảy Màu, Gốc Cột Điện và phố lẩu cá đuối Nguyễn Trường Tộ.
-          </p>
         </div>
 
         <div class="control-strip">
           <div class="filter-group" role="group" aria-label="Lọc theo ngày">
             <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tất cả 3 ngày</button>
-            <button type="button" class="filter-btn" data-filter="1" aria-pressed="false">Ngày 1 (01/01)</button>
-            <button type="button" class="filter-btn" data-filter="2" aria-pressed="false">Ngày 2 (02/01)</button>
-            <button type="button" class="filter-btn" data-filter="3" aria-pressed="false">Ngày 3 (03/01)</button>
+            <button type="button" class="filter-btn" data-filter="1" aria-pressed="false">T6 01/01</button>
+            <button type="button" class="filter-btn" data-filter="2" aria-pressed="false">T7 02/01</button>
+            <button type="button" class="filter-btn" data-filter="3" aria-pressed="false">CN 03/01</button>
+          </div>
+          <div class="live-bar print-hide" id="live-bar">
+            <div class="live-status" id="live-status" aria-live="polite">
+              <span class="live-dot" id="live-dot" aria-hidden="true"></span>
+              <span class="live-status-text" id="live-status-text">Đang kiểm tra giờ hiện tại...</span>
+            </div>
+            <div class="live-actions">
+              <button type="button" class="live-chip live-chip--go" id="live-jump-btn" hidden>Tới mốc này</button>
+              <button type="button" class="live-chip" id="live-sim-toggle" aria-expanded="false" aria-controls="live-sim-panel">Xem thử giờ</button>
+            </div>
+          </div>
+          <div class="live-sim print-hide" id="live-sim-panel" hidden>
+            <label class="sim-field" for="sim-day">
+              Ngày
+              <select id="sim-day">
+                <option value="2027-01-01">T6 01/01</option>
+                <option value="2027-01-02">T7 02/01</option>
+                <option value="2027-01-03">CN 03/01</option>
+              </select>
+            </label>
+            <label class="sim-field" for="sim-time">
+              Giờ
+              <input type="time" id="sim-time" value="18:30">
+            </label>
+            <button type="button" class="live-chip" id="sim-reset-btn">Về giờ thực</button>
           </div>
         </div>
 
-        <div class="live-note">
-          <strong>Lưu ý dịp Tết Dương lịch (01/01 – 03/01/2027):</strong> Bạch Dinh mở cửa bình thường vào Thứ Bảy 02/01. Nên đi ăn <strong>Lẩu 100k</strong> sớm (~18:15) tối T6 01/01 (quán bình dân rất đông, dễ hết món dịp lễ), tới sớm 17:15–17:30 hoặc gọi giữ bàn <strong>Ốc Tự Nhiên 2</strong> cho tối T7 02/01, và rời Bà Rịa khoảng 13:30 chiều CN 03/01 để tránh cao điểm kẹt xe QL51 / cao tốc Long Thành – Dầu Giây.
+        <div class="holiday-note">
+          <strong>Lưu ý dịp Tết Dương lịch (01/01 – 03/01/2027):</strong> Bạch Dinh mở cửa bình thường vào Thứ Bảy 02/01. Nên đi ăn <strong>Lẩu 100k</strong> sớm (~18:15) tối T6 01/01, tới sớm 17:15–17:30 hoặc gọi giữ bàn <strong>Ốc Tự Nhiên 2</strong> tối T7 02/01, và rời Bà Rịa khoảng 13:30 chiều CN 03/01 để tránh cao điểm kẹt xe QL51 / cao tốc Long Thành – Dầu Giây.
         </div>
 
         <!-- DAY 1 -->
-        <section class="day-section" data-day="1" aria-labelledby="day-1-heading">
+        <section class="day-section" data-day="1" data-date="2027-01-01" aria-labelledby="day-1-heading">
           <div class="day-header">
-            <h2 class="day-title" id="day-1-heading">Ngày 1 — Thứ Sáu, 01/01/2027: Đến Vũng Tàu, check-in Helen Hotel 13:00 và ăn lẩu cá đuối</h2>
-            <p class="day-route">Lộ trình: Gửi đồ tại Helen Hotel &amp; Apartment, Bánh Khọt Cây Xoài, SOHO Coffee, check-in 13:00, Tượng Chúa Kitô và Lẩu 100k.</p>
+            <h2 class="day-title" id="day-1-heading">Ngày 1 — Thứ Sáu, 01/01/2027</h2>
+            <p class="day-route">Đến Vũng Tàu, gửi đồ Helen Hotel, Bánh Khọt Cây Xoài, SOHO Coffee, check-in 13:00, Tượng Chúa Kitô và Lẩu 100k.</p>
           </div>
           <ol class="timeline">
-            <li class="stop stop--hotel">
-              <div class="stop-time">10:00 – 10:30</div>
+            <li class="stop stop--hotel" data-start="10:00" data-end="10:30">
+              <div class="stop-rail">
+                <span class="stop-time-pill">10:00 – 10:30</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Gửi hành lý tại Helen Hotel &amp; Apartment</h3>
                   <span class="badge badge-cat">Lưu trú</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">Lô H52–H53 Hoàng Trọng Mậu, Khu biệt thự Á Châu, P.2</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">Lô H52–H53 Hoàng Trọng Mậu, Khu biệt thự Á Châu, P.2</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://maps.app.goo.gl/kKQkDDn4fp13fkyy9" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
                 <p class="stop-note">Sáng 01/01 dịp lễ có thể đông xe từ TP.HCM đi Vũng Tàu; liên hệ trước lễ tân để gửi hành lý gọn nhẹ và hỏi xem có thể nhận phòng sớm hơn 13:00 nếu có phòng trống không.</p>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://maps.app.goo.gl/kKQkDDn4fp13fkyy9" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
-                </div>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">10:30 – 11:30</div>
+            <li class="stop" data-start="10:30" data-end="11:30">
+              <div class="stop-rail">
+                <span class="stop-time-pill">10:30 – 11:30</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Brunch tại Bánh Khọt Cây Xoài</h3>
-                  <span class="badge badge-cat">Ăn uống</span>
                   <span class="badge badge-rating">~4.2★</span>
                   <span class="badge badge-sun">Đông lễ / hay hết sớm</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">110 Cô Giang, P.4</span>
-                  <span>06:00 – 14:00 | ~100k – 130k / 2 người</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">110 Cô Giang, P.4</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Khot+Cay+Xoai+110+Co+Giang+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Quán local từ danh sách gợi ý, bánh giòn và rau sống đầy đặn. Không nhận đặt bàn trước; dịp 01/01 có thể đông hoặc hết bánh sớm hơn 14:00.</p>
-                <div class="stop-backup"><strong>Backup nếu đông/hết sớm:</strong> Bánh Khọt Bà Hai (42 Trần Đồng, ~4.0★) hoặc Bánh bèo &amp; bánh khọt Cô Bảy Màu (8A Phan Chu Trinh, ~4.6★).</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Khot+Cay+Xoai+110+Co+Giang+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Mở: 06:00 – 14:00</span>
+                  <span class="fact-chip">~100k – 130k / 2 người</span>
+                </div>
+                <p class="stop-note">Quán local, bánh giòn và rau sống đầy đặn. Không nhận đặt bàn trước; dịp 01/01 có thể đông hoặc hết bánh sớm hơn 14:00.</p>
+                <div class="stop-backup">
+                  <strong>Backup nếu đông/hết sớm:</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-bahai" data-jump="bk-bahai">Bánh Khọt Bà Hai ~4.0★</a>
+                    <a class="backup-jump" href="#pick-cobaymau" data-jump="pick-cobaymau">Cô Bảy Màu ~4.6★</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">11:30 – 12:45</div>
+            <li class="stop" data-start="11:30" data-end="12:45">
+              <div class="stop-rail">
+                <span class="stop-time-pill">11:30 – 12:45</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Café tránh nắng view biển tại SOHO Coffee</h3>
-                  <span class="badge badge-cat">Café biển</span>
+                  <h3>Café tránh nắng tại SOHO Coffee</h3>
                   <span class="badge badge-rating">~4.6★</span>
                   <span class="badge badge-sun">Rất đông dịp lễ</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">66 Hạ Long, P.2</span>
-                  <span>~6–7 phút từ Helen Hotel | 35k – 75k/ly (~90k – 140k / 2 người)</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">66 Hạ Long, P.2<span class="loc-sub">~6–7 phút từ Helen Hotel</span></span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=SOHO+Coffee+66+Ha+Long+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
+                </div>
+                <div class="stop-facts">
+                  <span class="fact-chip">Nước: 35k – 75k/ly</span>
+                  <span class="fact-chip">~90k – 140k / 2 người</span>
                 </div>
                 <p class="stop-note">Không gian Địa Trung Hải trắng và xanh, có phòng máy lạnh nhìn thẳng ra Bãi Trước. Ngồi nghỉ mát vừa khít tới giờ nhận phòng.</p>
-                <div class="stop-backup"><strong>Backup nếu kín bàn máy lạnh:</strong> OASIS SEA Coffee &amp; Tea (1A Trần Phú, ~4.2★, 39k–79k/ly, 24/7) hoặc Cà phê Ô Cấp (90A Hạ Long, &gt;4.2★, 30k–50k/ly).</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=SOHO+Coffee+66+Ha+Long+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-backup">
+                  <strong>Backup nếu kín bàn máy lạnh:</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#cafe-oasis" data-jump="cafe-oasis">OASIS SEA ~4.2★</a>
+                    <a class="backup-jump" href="#cafe-ocap" data-jump="cafe-ocap">Cà phê Ô Cấp &gt;4.2★</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop stop--hotel">
-              <div class="stop-time">12:55 – 15:30</div>
+            <li class="stop stop--hotel" data-start="12:55" data-end="15:30">
+              <div class="stop-rail">
+                <span class="stop-time-pill">12:55 – 15:30</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Nhận phòng Helen Hotel &amp; Apartment đúng 13:00 và nghỉ trưa</h3>
+                  <h3>Nhận phòng Helen Hotel đúng 13:00 &amp; nghỉ trưa</h3>
                   <span class="badge badge-cat">Check-in</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">Lô H52–H53 Hoàng Trọng Mậu, P.2</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">Lô H52–H53 Hoàng Trọng Mậu, P.2</span>
+                  </div>
                 </div>
                 <p class="stop-note">Quay về làm thủ tục check-in, tắm rửa và nghỉ trưa hồi sức cho hoạt động buổi chiều.</p>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">15:30 – 17:15</div>
+            <li class="stop" data-start="15:30" data-end="17:15">
+              <div class="stop-rail">
+                <span class="stop-time-pill">15:30 – 17:15</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Tượng Chúa Kitô dang tay (hoặc tắm biển Bãi Sau)</h3>
+                  <h3>Tượng Chúa Kitô dang tay</h3>
                   <span class="badge badge-cat">Tham quan</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">Núi Nhỏ, đường Thùy Vân / số 2 Hạ Long</span>
-                  <span>07:00 – 17:00, miễn phí vé</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">Núi Nhỏ, đường Thùy Vân / số 2 Hạ Long</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Tuong+Chua+Kito+Vua+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Chỉ tốn tiền gửi xe dưới chân núi. Nếu muốn leo vào trong tượng lên đài quan sát, cần mặc áo có tay và quần hoặc váy qua gối. Có thể đổi sang dạo hoặc tắm biển Bãi Sau nếu thích nhẹ nhàng.</p>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Tuong+Chua+Kito+Vua+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Mở: 07:00 – 17:00</span>
+                  <span class="fact-chip">Miễn phí vé (chỉ gửi xe)</span>
                 </div>
+                <p class="stop-note">Nếu muốn leo vào trong tượng lên đài quan sát, cần mặc áo có tay và quần hoặc váy qua gối. Có thể đổi sang dạo hoặc tắm biển Bãi Sau nếu thích nhẹ nhàng.</p>
               </div>
             </li>
 
-            <li class="stop stop--hotel">
-              <div class="stop-time">17:15 – 18:15</div>
+            <li class="stop stop--hotel" data-start="17:15" data-end="18:15">
+              <div class="stop-rail">
+                <span class="stop-time-pill">17:15 – 18:15</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Về Helen Hotel tắm nước ngọt và thay đồ</h3>
+                  <h3>Về Helen Hotel tắm nước ngọt &amp; thay đồ</h3>
                   <span class="badge badge-cat">Lưu trú</span>
                 </div>
                 <p class="stop-note">Nghỉ ngắn rồi ra ăn tối sớm khoảng 18:15 để tránh cảnh chờ bàn giờ cao điểm tối 01/01.</p>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">18:15 – 20:15</div>
+            <li class="stop" data-start="18:15" data-end="20:15">
+              <div class="stop-rail">
+                <span class="stop-time-pill">18:15 – 20:15</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Ăn tối tại Lẩu 100k (Lẩu cá đuối)</h3>
-                  <span class="badge badge-cat">Lẩu local</span>
                   <span class="badge badge-rating">~4.4–4.6★</span>
                   <span class="badge badge-warn">Rất đông tối lễ / hay hết sớm</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">Khu Nam Kỳ Khởi Nghĩa, trung tâm Vũng Tàu</span>
-                  <span>~4 phút từ Helen Hotel | 10:00 – 23:00</span>
-                  <span>Lẩu 100k (~180k – 260k / 2 người)</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">Khu Nam Kỳ Khởi Nghĩa, trung tâm Vũng Tàu<span class="loc-sub">~4 phút từ Helen Hotel</span></span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://maps.app.goo.gl/x8FAYVDaqGB1CUT18" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Quán bình dân đúng chuẩn ngon bổ rẻ: nồi lẩu cá đuối chỉ <strong>100k</strong>, nước lẩu măng chua thanh, kèm nhiều món nhậu/hải sản 55k–100k (vú heo nướng, tôm tích bơ cay, ốc bươu nhồi thịt). Tối lễ 01/01 nên đi sớm tầm <strong>18:15</strong> tránh chờ bàn lâu hoặc hết món sớm.</p>
-                <div class="stop-backup"><strong>Backup lẩu cá đuối (&gt;4.0★):</strong> Lẩu cá đuối 66 (47 Nguyễn Trường Tộ, ~4.2★, SĐT <a href="tel:0796478468">0796 478 468</a> — có gan cá đuối), Lẩu cá đuối Bà Sáu (72 Nguyễn Trường Tộ, ~4.0–4.2★, SĐT <a href="tel:0704733076">0704 733 076</a>), Lẩu cá đuối Khê (36/1 Trần Hưng Đạo, ~4.5–4.8★, SĐT <a href="tel:0346330686">0346 330 686</a>), hoặc Cô Hồng (18 Hùng Vương, ~4.0–4.4★).</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://maps.app.goo.gl/x8FAYVDaqGB1CUT18" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Mở: 10:00 – 23:00</span>
+                  <span class="fact-chip">Lẩu 100k (~180k – 260k / 2 người)</span>
+                </div>
+                <p class="stop-note">Quán bình dân đúng chuẩn ngon bổ rẻ: nồi lẩu cá đuối chỉ <strong>100k</strong>, nước lẩu măng chua thanh, kèm nhiều món nhậu/hải sản 55k–100k (vú heo nướng, tôm tích bơ cay, ốc bươu nhồi thịt). Tối lễ 01/01 nên đi sớm tầm <strong>18:15</strong>.</p>
+                <div class="stop-backup">
+                  <strong>Backup lẩu cá đuối (&gt;4.0★):</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-lau66" data-jump="bk-lau66">Lẩu cá đuối 66 ~4.2★</a>
+                    <a class="backup-jump" href="#bk-basau" data-jump="bk-basau">Bà Sáu ~4.0–4.2★</a>
+                    <a class="backup-jump" href="#bk-khe" data-jump="bk-khe">Khê ~4.5–4.8★</a>
+                    <a class="backup-jump" href="#bk-cohong" data-jump="bk-cohong">Cô Hồng ~4.0–4.4★</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">20:30 – 21:45</div>
+            <li class="stop" data-start="20:30" data-end="21:45">
+              <div class="stop-rail">
+                <span class="stop-time-pill">20:30 – 21:45</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Dạo công viên biển Bãi Sau và nghỉ sớm</h3>
+                  <h3>Dạo công viên biển Bãi Sau &amp; nghỉ sớm</h3>
                   <span class="badge badge-cat">Thư giãn</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">Dọc đường Thùy Vân, Bãi Sau</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">Dọc đường Thùy Vân, Bãi Sau</span>
+                  </div>
                 </div>
-                <p class="stop-note">Hóng gió biển, ăn vặt nhẹ rồi quay về ngủ trước 22:30 để hôm sau dậy sớm ngắm bình minh.</p>
+                <p class="stop-note">Hóng gió biển, ăn vặt nhẹ rồi quay về ngủ trước 22:30 để sáng hôm sau dậy sớm ngắm bình minh.</p>
               </div>
             </li>
           </ol>
         </section>
 
         <!-- DAY 2 -->
-        <section class="day-section" data-day="2" aria-labelledby="day-2-heading">
+        <section class="day-section" data-day="2" data-date="2027-01-02" aria-labelledby="day-2-heading">
           <div class="day-header">
-            <h2 class="day-title" id="day-2-heading">Ngày 2 — Thứ Bảy, 02/01/2027: Ngắm bình minh, Hải Đăng, Bạch Dinh và hải sản Ốc Tự Nhiên</h2>
-            <p class="day-route">Lộ trình: Mũi Nghinh Phong, Bánh Mì Chảo Loan Kim, Hải Đăng và Lightroom, Bạch Dinh, Hàu né Tâm Nguyễn, Nali Beach, Ốc Tự Nhiên 2 (34 Trần Phú) và OASIS SEA (1A Trần Phú).</p>
+            <h2 class="day-title" id="day-2-heading">Ngày 2 — Thứ Bảy, 02/01/2027</h2>
+            <p class="day-route">Bình minh Mũi Nghinh Phong, Loan Kim, Hải Đăng &amp; Lightroom, Bạch Dinh, Hàu né Tâm Nguyễn, Nali Beach, Ốc Tự Nhiên 2 và OASIS SEA.</p>
           </div>
           <ol class="timeline">
-            <li class="stop stop--hotel">
-              <div class="stop-time">05:10 – 05:25</div>
+            <li class="stop stop--hotel" data-start="05:10" data-end="05:25">
+              <div class="stop-rail">
+                <span class="stop-time-pill">05:10 – 05:25</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Thức dậy và chuẩn bị áo khoác mỏng</h3>
+                  <h3>Thức dậy &amp; chuẩn bị áo khoác mỏng</h3>
                   <span class="badge badge-cat">Chuẩn bị</span>
                 </div>
                 <p class="stop-note">Đầu tháng 1 gió biển lúc rạng sáng khá lạnh. Mang theo áo khoác mỏng, sạc dự phòng và nước suối trước khi rời Helen Hotel.</p>
               </div>
             </li>
 
-            <li class="stop stop--sunrise">
-              <div class="stop-time">05:25 – 06:35</div>
+            <li class="stop stop--sunrise" data-start="05:25" data-end="06:35">
+              <div class="stop-rail">
+                <span class="stop-time-pill">05:25 – 06:35</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Ngắm bình minh tại Mũi Nghinh Phong</h3>
                   <span class="badge badge-sun">Bình minh 02/01</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">Số 1 Hạ Long, P.2</span>
-                  <span>~5 phút từ Helen Hotel</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">Số 1 Hạ Long, P.2<span class="loc-sub">~5 phút từ Helen Hotel</span></span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mui+Nghinh+Phong+1+Ha+Long+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Đầu tháng 1 mặt trời mọc khoảng <strong>05:53 – 06:10</strong>; có mặt từ 05:30. Chọn Mũi Nghinh Phong vì đường đi dễ và an toàn lúc trời còn tối, có Cổng Trời và vách đá hướng biển. (Đồi Con Heo nằm ở mục Dự phòng.)</p>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Mui+Nghinh+Phong+1+Ha+Long+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Mặt trời mọc: 05:53 – 06:10</span>
+                  <span class="fact-chip">Có mặt lúc 05:30</span>
+                </div>
+                <p class="stop-note">Đường đi dễ và an toàn lúc trời còn tối, có Cổng Trời và vách đá hướng biển.</p>
+                <div class="stop-backup">
+                  <strong>Backup ngắm bình minh:</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-doiconheo" data-jump="bk-doiconheo">Đồi Con Heo</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">06:45 – 07:45</div>
+            <li class="stop" data-start="06:45" data-end="07:45">
+              <div class="stop-rail">
+                <span class="stop-time-pill">06:45 – 07:45</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Ăn sáng tại Bánh Mì Chảo Loan Kim</h3>
-                  <span class="badge badge-cat">Ăn uống</span>
                   <span class="badge badge-rating">~4.5★</span>
                   <span class="badge badge-sun">Đông 07:00–09:00</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">12 Phan Đăng Lưu, P.3</span>
-                  <span>Quán ăn sáng local | ~100k – 130k / 2 người</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">12 Phan Đăng Lưu, P.3</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Mi+Chao+Loan+Kim+12+Phan+Dang+Luu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Lựa chọn số 1 cho bữa sáng: topping pate, xíu mại, trứng lòng đào đầy đặn. Đi tầm 06:45 sẽ kịp trước giờ cao điểm 07:00–09:00.</p>
-                <div class="stop-backup"><strong>Backup món nước buổi sáng:</strong> Phở Phúc Hưng (82 Hùng Vương, ~4.0–4.3★) hoặc Bún Bò Hương Giang (9 Lê Văn Lộc, ~4.0★).</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Mi+Chao+Loan+Kim+12+Phan+Dang+Luu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Quán ăn sáng local</span>
+                  <span class="fact-chip">~100k – 130k / 2 người</span>
+                </div>
+                <p class="stop-note">Topping pate, xíu mại, trứng lòng đào đầy đặn. Đi tầm 06:45 sẽ kịp trước giờ cao điểm 07:00–09:00.</p>
+                <div class="stop-backup">
+                  <strong>Backup món nước buổi sáng:</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-phuchung" data-jump="bk-phuchung">Phở Phúc Hưng ~4.0–4.3★</a>
+                    <a class="backup-jump" href="#bk-huonggiang" data-jump="bk-huonggiang">Bún Bò Hương Giang ~4.0★</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">08:00 – 09:45</div>
+            <li class="stop" data-start="08:00" data-end="09:45">
+              <div class="stop-rail">
+                <span class="stop-time-pill">08:00 – 09:45</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Ngọn Hải Đăng, Yaourt Cô Tiên và Lightroom Coffee Studio</h3>
-                  <span class="badge badge-cat">Tham quan &amp; café</span>
+                  <h3>Ngọn Hải Đăng, Yaourt Cô Tiên &amp; Lightroom Coffee</h3>
                   <span class="badge badge-rating">~4.4–4.5★</span>
+                  <span class="badge badge-cat">Tham quan &amp; café</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">Đường Hải Đăng, P.2 (số 36 &amp; hẻm 23)</span>
-                  <span>Lightroom: 07:00 – 23:00 | 30k – 60k/ly (~100k – 150k / 2 người)</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">Đường Hải Đăng, P.2 (số 36 &amp; hẻm 23)</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Lightroom+Coffee+Studio+Hai+Dang+Vung+Tau" target="_blank" rel="noopener noreferrer">Maps Lightroom</a>
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Yaourt+Co+Tien+36+Hai+Dang+Vung+Tau" target="_blank" rel="noopener noreferrer">Maps Yaourt</a>
+                  </div>
+                </div>
+                <div class="stop-facts">
+                  <span class="fact-chip">Lightroom: 07:00 – 23:00</span>
+                  <span class="fact-chip">30k – 60k/ly (~100k – 150k / 2 người)</span>
                 </div>
                 <p class="stop-note">Chạy cung đường cây sứ lên Hải Đăng chụp ảnh, ăn nhẹ sữa chua dẻo trứng lòng đào ở Yaourt Cô Tiên (số 36, ~4.0–4.5★, mở 08:00–18:00) rồi nghỉ chân uống café nhìn xuống Bãi Trước tại Lightroom.</p>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lightroom+Coffee+Studio+Hai+Dang+Vung+Tau" target="_blank" rel="noopener noreferrer">Maps Lightroom</a>
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Yaourt+Co+Tien+36+Hai+Dang+Vung+Tau" target="_blank" rel="noopener noreferrer">Maps Yaourt Cô Tiên</a>
-                </div>
               </div>
             </li>
 
-            <li class="stop" id="day2-bachdinh">
-              <div class="stop-time">10:00 – 11:30</div>
+            <li class="stop" id="day2-bachdinh" data-start="10:00" data-end="11:30">
+              <div class="stop-rail">
+                <span class="stop-time-pill">10:00 – 11:30</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Tham quan Bạch Dinh (Villa Blanche)</h3>
-                  <span class="badge badge-cat">Tham quan</span>
                   <span class="badge badge-rating">Mở cửa Thứ Bảy</span>
+                  <span class="badge badge-cat">Tham quan</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">4–6 Trần Phú, P.1</span>
-                  <span>Thứ Bảy 02/01: sáng 07:30 – 11:30, chiều 13:30 – 17:00</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">4–6 Trần Phú, P.1</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bach+Dinh+4+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Vé tham quan khoảng 15.000 – 30.000đ. Ngày 02/01/2027 rơi vào Thứ Bảy nên Bạch Dinh mở cửa đón khách bình thường (cuối tuần thường linh hoạt hơn ngày thường).</p>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bach+Dinh+4+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Sáng 07:30–11:30 / Chiều 13:30–17:00</span>
+                  <span class="fact-chip">Vé: 15k – 30k/người</span>
                 </div>
+                <p class="stop-note">Ngày 02/01/2027 rơi vào Thứ Bảy nên Bạch Dinh mở cửa đón khách bình thường (cuối tuần thường linh hoạt hơn ngày thường).</p>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">11:45 – 13:00</div>
+            <li class="stop" data-start="11:45" data-end="13:00">
+              <div class="stop-rail">
+                <span class="stop-time-pill">11:45 – 13:00</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Ăn trưa tại Hàu né Tâm Nguyễn</h3>
-                  <span class="badge badge-cat">Ăn uống</span>
                   <span class="badge badge-rating">~4.5★</span>
                   <span class="badge badge-warn">Rất đông trưa lễ</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">04 Lê Lợi, P.1 (địa chỉ mới)</span>
-                  <span>Liên hệ: <a href="tel:0912061827">0912 061 827</a></span>
-                  <span>09:00 – 22:00 | ~160k – 250k / 2 người</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">04 Lê Lợi, P.1<span class="loc-sub">Địa chỉ mới (danh sách cũ ghi 3 Hoàng Diệu)</span></span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="phone-btn" href="tel:0912061827"><svg style="width:0.9rem;height:0.9rem" aria-hidden="true"><use href="#ic-phone"/></svg>0912 061 827</a>
+                    <a class="map-btn" href="https://maps.app.goo.gl/7gyyCJhD52hgQTac7" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Khoảng 3.700 đánh giá trên Google Maps. Nên gọi hỏi tình trạng bàn trước khi tới hoặc ghé sớm <strong>11:30 – 11:45</strong>. Lưu ý danh sách cũ vẫn ghi địa chỉ số 3 Hoàng Diệu.</p>
-                <div class="stop-backup"><strong>Backup nếu chờ lâu:</strong> Cơm niêu Đất Việt (59 Ngô Đức Kế, P.7, ~4.1★ — không gian rộng rãi, dễ có bàn).</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://maps.app.goo.gl/7gyyCJhD52hgQTac7" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Mở: 09:00 – 22:00</span>
+                  <span class="fact-chip">~160k – 250k / 2 người</span>
+                </div>
+                <p class="stop-note">Khoảng 3.700 đánh giá trên Google Maps. Nên gọi hỏi tình trạng bàn trước khi tới hoặc ghé sớm <strong>11:30 – 11:45</strong>.</p>
+                <div class="stop-backup">
+                  <strong>Backup nếu chờ lâu:</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-datviet" data-jump="bk-datviet">Cơm niêu Đất Việt ~4.1★</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop stop--hotel">
-              <div class="stop-time">13:00 – 15:30</div>
+            <li class="stop stop--hotel" data-start="13:00" data-end="15:30">
+              <div class="stop-rail">
+                <span class="stop-time-pill">13:00 – 15:30</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Về Helen Hotel nghỉ trưa</h3>
@@ -1432,64 +2034,100 @@
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">15:30 – 17:15</div>
+            <li class="stop" data-start="15:30" data-end="17:15">
+              <div class="stop-rail">
+                <span class="stop-time-pill">15:30 – 17:15</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Chạy cung đường ven biển Trần Phú và café chiều tại Nali Beach</h3>
-                  <span class="badge badge-cat">Café biển</span>
+                  <h3>Café chiều ven biển tại Nali Beach</h3>
                   <span class="badge badge-rating">~4.0★</span>
+                  <span class="badge badge-cat">Café biển</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">39 / 192 Trần Phú, P.5 (khu Bãi Dâu)</span>
-                  <span>07:00 – 22:30 | 35k – 60k/ly (~80k – 120k / 2 người)</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">39 / 192 Trần Phú, P.5<span class="loc-sub">Khu Bãi Dâu</span></span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Nali+Beach+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Đường Trần Phú buổi chiều rất mát và thuận tuyến thẳng tới Ốc Tự Nhiên 2 (34 Trần Phú) ăn tối ngắm hoàng hôn mà không phải vòng ngược lại.</p>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Nali+Beach+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Mở: 07:00 – 22:30</span>
+                  <span class="fact-chip">35k – 60k/ly (~80k – 120k / 2 người)</span>
                 </div>
+                <p class="stop-note">Chạy cung đường Trần Phú buổi chiều rất mát và thuận tuyến thẳng tới Ốc Tự Nhiên 2 (34 Trần Phú) ăn tối ngắm hoàng hôn mà không phải vòng ngược lại.</p>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">17:30 – 19:30</div>
+            <li class="stop" data-start="17:30" data-end="19:30">
+              <div class="stop-rail">
+                <span class="stop-time-pill">17:30 – 19:30</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Ăn tối hải sản ngon bổ rẻ tại Ốc Tự Nhiên 2</h3>
-                  <span class="badge badge-cat">Hải sản local</span>
+                  <h3>Ăn tối hải sản tại Ốc Tự Nhiên 2</h3>
                   <span class="badge badge-rating">~4.2–4.3★</span>
                   <span class="badge badge-warn">Nên đi sớm / Rất đông T7 lễ</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">34 Trần Phú, P.1</span>
-                  <span>Liên hệ: <a href="tel:0903376468">0903 376 468</a></span>
-                  <span>10:00 – 23:00 | Ốc 20k – 60k/đĩa (~280k – 420k / 2 người)</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">34 Trần Phú, P.1<span class="loc-sub">Mặt tiền biển ngắm hoàng hôn</span></span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="phone-btn" href="tel:0903376468"><svg style="width:0.9rem;height:0.9rem" aria-hidden="true"><use href="#ic-phone"/></svg>0903 376 468</a>
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Oc+Tu+Nhien+2+34+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Quán hải sản và ốc bình dân lâu đời được cả dân địa phương lẫn Google Maps đánh giá cao, nằm ngay mặt tiền Trần Phú ngắm hoàng hôn. Tối Thứ Bảy 02/01 rất đông nên đi đúng <strong>17:30</strong> hoặc gọi hỏi bàn trước; nhớ hỏi kỹ giá hải sản cân ký trước khi chế biến.</p>
-                <div class="stop-backup"><strong>Backup hải sản ngon bổ rẻ (&gt;4.0★):</strong> Hải sản Hùng Chi (F19 Ông Ích Khiêm, P.6, ~4.0–4.3★, SĐT <a href="tel:0905965556">0905 965 556</a> — ghe biển trực tiếp chuẩn local), Ốc Thiên Nhiên (60 Võ Thị Sáu, P.2, ~4.1–4.2★ — gần Helen Hotel), Quán Nướng Cô Nên (20 Trần Phú, P.1, ~4.0–4.2★), hoặc Ốc Năm Tầng (11G2 Nguyễn Thái Học, P.7, ~4.1–4.3★, 45k–65k/món).</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Oc+Tu+Nhien+2+34+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Mở: 10:00 – 23:00</span>
+                  <span class="fact-chip">Ốc 20k – 60k/đĩa (~280k – 420k / 2 người)</span>
+                </div>
+                <p class="stop-note">Quán hải sản và ốc bình dân lâu đời được cả dân địa phương lẫn Google Maps đánh giá cao. Tối Thứ Bảy 02/01 rất đông nên đi đúng <strong>17:30</strong> hoặc gọi hỏi bàn trước; nhớ hỏi kỹ giá hải sản cân ký trước khi chế biến.</p>
+                <div class="stop-backup">
+                  <strong>Backup hải sản ngon bổ rẻ (&gt;4.0★):</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-hungchi" data-jump="bk-hungchi">Hải sản Hùng Chi ~4.0–4.3★</a>
+                    <a class="backup-jump" href="#bk-thiennhien" data-jump="bk-thiennhien">Ốc Thiên Nhiên ~4.1–4.2★</a>
+                    <a class="backup-jump" href="#bk-conen" data-jump="bk-conen">Quán Nướng Cô Nên ~4.0–4.2★</a>
+                    <a class="backup-jump" href="#bk-namtang" data-jump="bk-namtang">Ốc Năm Tầng ~4.1–4.3★</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">20:00 – 21:30</div>
+            <li class="stop" data-start="20:00" data-end="21:30">
+              <div class="stop-rail">
+                <span class="stop-time-pill">20:00 – 21:30</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Chill tối sát biển tại OASIS SEA Coffee &amp; Tea</h3>
-                  <span class="badge badge-cat">Café biển 24/7</span>
+                  <h3>Café tối sát biển tại OASIS SEA</h3>
                   <span class="badge badge-rating">~4.2★</span>
-                  <span class="badge badge-cat">Giá vừa phải</span>
+                  <span class="badge badge-cat">Café 24/7</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">1A Trần Phú, P.1</span>
-                  <span>Mở 24/7 | 39k – 79k/ly (~90k – 150k / 2 người)</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">1A Trần Phú, P.1</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=OASIS+SEA+Coffee+1A+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
+                </div>
+                <div class="stop-facts">
+                  <span class="fact-chip">Mở cửa 24/7</span>
+                  <span class="fact-chip">39k – 79k/ly (~90k – 150k / 2 người)</span>
                 </div>
                 <p class="stop-note">Quán café sát biển cực rộng, không gian thoải mái, gió mát và nước uống dưới 100k/ly — rất hợp ngồi trò chuyện buổi tối cho nhóm 2 người.</p>
-                <div class="stop-backup"><strong>Backup café tối giá mềm:</strong> Jolie Mod Coffee (150 Hạ Long, &gt;4.2★, 20k–50k/ly) hoặc Sea &amp; Sun (47 Trần Phú, &gt;4.2★, 30k–50k/ly).</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=OASIS+SEA+Coffee+1A+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-backup">
+                  <strong>Backup café tối giá mềm:</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-joliemod" data-jump="bk-joliemod">Jolie Mod &gt;4.2★</a>
+                    <a class="backup-jump" href="#bk-seasun" data-jump="bk-seasun">Sea &amp; Sun &gt;4.2★</a>
+                  </div>
                 </div>
               </div>
             </li>
@@ -1497,110 +2135,159 @@
         </section>
 
         <!-- DAY 3 -->
-        <section class="day-section" data-day="3" aria-labelledby="day-3-heading">
+        <section class="day-section" data-day="3" data-date="2027-01-03" aria-labelledby="day-3-heading">
           <div class="day-header">
-            <h2 class="day-title" id="day-3-heading">Ngày 3 — Chủ Nhật, 03/01/2027: Sáng thong thả, mua quà, check-out và ăn trưa tiện đường về</h2>
-            <p class="day-route">Lộ trình: Cô Bảy Màu (~3–4 phút từ Helen Hotel), Cà phê Ô Cấp (90A Hạ Long), Gốc Cột Điện / Chợ Xóm Lưới, check-out 12:00 và Bánh Canh Ghẹ Ốc Gái tại Bà Rịa.</p>
+            <h2 class="day-title" id="day-3-heading">Ngày 3 — Chủ Nhật, 03/01/2027</h2>
+            <p class="day-route">Cô Bảy Màu, Cà phê Ô Cấp, mua quà Gốc Cột Điện / Chợ Xóm Lưới, check-out 12:00 và Bánh Canh Ghẹ Ốc Gái tại Bà Rịa.</p>
           </div>
           <ol class="timeline">
-            <li class="stop">
-              <div class="stop-time">07:30 – 08:30</div>
+            <li class="stop" data-start="07:30" data-end="08:30">
+              <div class="stop-rail">
+                <span class="stop-time-pill">07:30 – 08:30</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Ăn sáng tại Bánh bèo &amp; bánh khọt Cô Bảy Màu</h3>
-                  <span class="badge badge-cat">Ăn uống</span>
+                  <h3>Ăn sáng tại Cô Bảy Màu</h3>
                   <span class="badge badge-rating">~4.6★</span>
                   <span class="badge badge-sun">Đông sáng CN / hay hết sớm</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">8A Phan Chu Trinh, P.2</span>
-                  <span>~3–4 phút từ Helen Hotel | 06:00 – 19:00 | ~80k – 110k / 2 người</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">8A Phan Chu Trinh, P.2<span class="loc-sub">~3–4 phút từ Helen Hotel</span></span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+beo+Co+Bay+Mau+8A+Phan+Chu+Trinh+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
                 </div>
-                <p class="stop-note">Quán local đánh giá rất cao ngay khu P.2 gần Bãi Sau, phục vụ bánh bèo, bánh khọt nóng hổi. Rất hợp cho buổi sáng cuối ngủ đủ giấc.</p>
-                <div class="stop-backup"><strong>Backup nếu đông/hết món:</strong> Phở Phúc Hưng (82 Hùng Vương, ~4.0–4.3★) hoặc Bánh Mì Chảo Loan Kim (12 Phan Đăng Lưu, ~4.5★).</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+beo+Co+Bay+Mau+8A+Phan+Chu+Trinh+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-facts">
+                  <span class="fact-chip">Mở: 06:00 – 19:00</span>
+                  <span class="fact-chip">~80k – 110k / 2 người</span>
+                </div>
+                <p class="stop-note">Quán bánh bèo &amp; bánh khọt local đánh giá rất cao ngay khu P.2 gần Bãi Sau, rất hợp cho buổi sáng cuối ngủ đủ giấc.</p>
+                <div class="stop-backup">
+                  <strong>Backup nếu đông/hết món:</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-phuchung" data-jump="bk-phuchung">Phở Phúc Hưng ~4.0–4.3★</a>
+                    <a class="backup-jump" href="#pick-loankim" data-jump="pick-loankim">Bánh Mì Chảo Loan Kim ~4.5★</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">08:45 – 10:15</div>
+            <li class="stop" data-start="08:45" data-end="10:15">
+              <div class="stop-rail">
+                <span class="stop-time-pill">08:45 – 10:15</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Café sáng view biển bình dân tại Cà phê Ô Cấp</h3>
-                  <span class="badge badge-cat">Café biển</span>
+                  <h3>Café sáng view biển tại Cà phê Ô Cấp</h3>
                   <span class="badge badge-rating">&gt;4.2★</span>
                   <span class="badge badge-cat">Giá bình dân</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">90A Hạ Long, P.2</span>
-                  <span>30k – 50k/ly (~70k – 100k / 2 người)</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">90A Hạ Long, P.2</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ca+Phe+O+Cap+90A+Ha+Long+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
+                </div>
+                <div class="stop-facts">
+                  <span class="fact-chip">Nước: 30k – 50k/ly</span>
+                  <span class="fact-chip">~70k – 100k / 2 người</span>
                 </div>
                 <p class="stop-note">Quán café lâu đời nằm bậc thang bám sườn đồi hướng thẳng ra biển, nhiều cây xanh râm mát, yên tĩnh và nước uống chỉ 30k–50k/ly.</p>
-                <div class="stop-backup"><strong>Backup café sáng view biển giá mềm:</strong> Sea &amp; Sun (47 Trần Phú, &gt;4.2★, 30k–50k/ly) hoặc Jolie Mod Coffee (150 Hạ Long, &gt;4.2★, 20k–50k/ly).</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ca+Phe+O+Cap+90A+Ha+Long+Vung+Tau" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-backup">
+                  <strong>Backup café sáng view biển giá mềm:</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-seasun" data-jump="bk-seasun">Sea &amp; Sun &gt;4.2★</a>
+                    <a class="backup-jump" href="#bk-joliemod" data-jump="bk-joliemod">Jolie Mod &gt;4.2★</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">10:15 – 11:15</div>
+            <li class="stop" data-start="10:15" data-end="11:15">
+              <div class="stop-rail">
+                <span class="stop-time-pill">10:15 – 11:15</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Mua đặc sản làm quà</h3>
-                  <span class="badge badge-cat">Mua sắm</span>
                   <span class="badge badge-sun">Xếp hàng đông sáng CN</span>
+                  <span class="badge badge-cat">Mua sắm</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">17B Nguyễn Trường Tộ, P.2 / Chợ Xóm Lưới, P.1</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">17B Nguyễn Trường Tộ, P.2 &amp; Chợ Xóm Lưới, P.1</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bong+lan+trung+muoi+Goc+Cot+Dien+17B+Nguyen+Truong+To+Vung+Tau" target="_blank" rel="noopener noreferrer">Maps Gốc Cột Điện</a>
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Cho+Xom+Luoi+Vung+Tau" target="_blank" rel="noopener noreferrer">Maps Chợ Xóm Lưới</a>
+                  </div>
                 </div>
-                <p class="stop-note">Sáng CN lễ <strong>Gốc Cột Điện</strong> (06:00 – 22:00, cách Helen Hotel ~4 phút) thường xếp hàng khá đông — bạn có thể ghé mua sớm lúc 08:30 ngay sau bữa sáng rồi gửi tủ mát khách sạn. Nếu mua hải sản tươi đóng thùng xốp mang về, ghé Chợ Xóm Lưới tại góc Nguyễn Công Trứ và Phan Bội Châu.</p>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bong+lan+trung+muoi+Goc+Cot+Dien+17B+Nguyen+Truong+To+Vung+Tau" target="_blank" rel="noopener noreferrer">Maps Gốc Cột Điện</a>
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cho+Xom+Luoi+Vung+Tau" target="_blank" rel="noopener noreferrer">Maps Chợ Xóm Lưới</a>
-                </div>
+                <p class="stop-note">Sáng CN lễ <strong>Gốc Cột Điện</strong> (06:00 – 22:00, cách Helen Hotel ~4 phút) thường xếp hàng khá đông — có thể ghé mua sớm lúc 08:30 sau bữa sáng rồi gửi tủ mát khách sạn. Nếu mua hải sản tươi đóng thùng xốp mang về, ghé Chợ Xóm Lưới tại góc Nguyễn Công Trứ và Phan Bội Châu.</p>
               </div>
             </li>
 
-            <li class="stop stop--hotel">
-              <div class="stop-time">11:15 – 12:00</div>
+            <li class="stop stop--hotel" data-start="11:15" data-end="12:00">
+              <div class="stop-rail">
+                <span class="stop-time-pill">11:15 – 12:00</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Thu dọn hành lý và check-out Helen Hotel &amp; Apartment</h3>
+                  <h3>Thu dọn hành lý &amp; check-out Helen Hotel</h3>
                   <span class="badge badge-cat">Check-out</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">Lô H52–H53 Hoàng Trọng Mậu, P.2</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">Lô H52–H53 Hoàng Trọng Mậu, P.2</span>
+                  </div>
                 </div>
                 <p class="stop-note">Kiểm tra lại giấy tờ, sạc dự phòng và đồ dùng cá nhân trước khi trả phòng lúc 12:00.</p>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">12:30 – 13:30</div>
+            <li class="stop" data-start="12:30" data-end="13:30">
+              <div class="stop-rail">
+                <span class="stop-time-pill">12:30 – 13:30</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
-                  <h3>Ăn trưa trên đường về tại Bánh Canh Ghẹ Ốc Gái</h3>
-                  <span class="badge badge-cat">Ăn uống</span>
+                  <h3>Ăn trưa trên đường về: Bánh Canh Ghẹ Ốc Gái</h3>
                   <span class="badge badge-rating">~4.0★+</span>
                   <span class="badge badge-sun">Đông trưa CN</span>
                 </div>
-                <div class="stop-meta">
-                  <span class="stop-address">Nguyễn Văn Linh, Phước Hiệp, TP. Bà Rịa</span>
-                  <span>~110k – 150k / 2 người</span>
+                <div class="stop-location">
+                  <div class="loc-main">
+                    <svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span class="loc-text">Nguyễn Văn Linh, Phước Hiệp, TP. Bà Rịa</span>
+                  </div>
+                  <div class="loc-actions">
+                    <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Canh+Ghe+Oc+Gai+Nguyen+Van+Linh+Ba+Ria" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                  </div>
+                </div>
+                <div class="stop-facts">
+                  <span class="fact-chip">~110k – 150k / 2 người</span>
                 </div>
                 <p class="stop-note">Gợi ý tiện đường rời Vũng Tàu về lại TP.HCM. Kiểm tra chính xác chi nhánh số 27 hoặc số 252 Nguyễn Văn Linh trên Google Maps trước khi rẽ vào.</p>
-                <div class="stop-backup"><strong>Backup nếu ngại chờ trưa CN:</strong> Ăn trưa sớm ngay tại Vũng Tàu trước khi check-out tại Cơm niêu Đất Việt (59 Ngô Đức Kế, P.7, ~4.1★) rồi chạy thẳng về nhà.</div>
-                <div class="stop-actions">
-                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Canh+Ghe+Oc+Gai+Nguyen+Van+Linh+Ba+Ria" target="_blank" rel="noopener noreferrer">Xem bản đồ</a>
+                <div class="stop-backup">
+                  <strong>Backup nếu ngại chờ trưa CN:</strong>
+                  <div class="backup-chips">
+                    <a class="backup-jump" href="#bk-datviet" data-jump="bk-datviet">Cơm niêu Đất Việt ~4.1★</a>
+                  </div>
                 </div>
               </div>
             </li>
 
-            <li class="stop">
-              <div class="stop-time">13:30 trở đi</div>
+            <li class="stop" data-start="13:30" data-end="23:59">
+              <div class="stop-rail">
+                <span class="stop-time-pill">13:30+</span>
+              </div>
               <div class="stop-body">
                 <div class="stop-top">
                   <h3>Khởi hành về nhà</h3>
@@ -1614,14 +2301,11 @@
       </div>
     </section>
 
-    <!-- HOMESTAY RESTAURANT AUDIT -->
-    <section class="section" id="quan-homestay">
+    <!-- LOCAL AUDIT & BACKUP -->
+    <section class="section" id="quan-local">
       <div class="wrap">
         <div class="section-head">
           <h2>Thẩm định danh sách quán ăn local</h2>
-          <p class="section-desc">
-            Toàn bộ quán từ danh sách gợi ý năm trước đã được đối chiếu lại địa chỉ thực tế và điểm đánh giá Google Maps để tránh đi nhầm chi nhánh cũ hoặc trúng quán dưới 4.0 sao.
-          </p>
         </div>
 
         <div class="tablist" role="tablist" aria-label="Phân loại quán ăn local">
@@ -1637,7 +2321,7 @@
               <thead>
                 <tr>
                   <th>Quán ăn</th>
-                  <th>Địa chỉ chuẩn (cập nhật)</th>
+                  <th>Địa chỉ chuẩn</th>
                   <th>Đánh giá</th>
                   <th>Giờ mở cửa</th>
                   <th>Bữa trong lịch</th>
@@ -1646,60 +2330,60 @@
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Bánh Khọt Cây Xoài</strong></td>
-                  <td>110 Cô Giang, P.4</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.2★</span></td>
-                  <td class="td-num">06:00–14:00</td>
-                  <td>Brunch Ngày 1</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Khot+Cay+Xoai+110+Co+Giang+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                  <td data-label="Quán ăn"><strong>Bánh Khọt Cây Xoài</strong></td>
+                  <td data-label="Địa chỉ">110 Cô Giang, P.4</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.2★</span></td>
+                  <td data-label="Giờ mở" class="td-num">06:00–14:00</td>
+                  <td data-label="Bữa">Brunch T6 01/01</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Khot+Cay+Xoai+110+Co+Giang+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
                 <tr>
-                  <td><strong>Lẩu 100k</strong></td>
-                  <td>Khu Nam Kỳ Khởi Nghĩa, TP. Vũng Tàu</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.4–4.6★</span></td>
-                  <td class="td-num">10:00–23:00</td>
-                  <td>Tối T6 01/01</td>
-                  <td><a class="map-link" href="https://maps.app.goo.gl/x8FAYVDaqGB1CUT18" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                  <td data-label="Quán ăn"><strong>Lẩu 100k</strong></td>
+                  <td data-label="Địa chỉ">Khu Nam Kỳ Khởi Nghĩa, TP. Vũng Tàu</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.4–4.6★</span></td>
+                  <td data-label="Giờ mở" class="td-num">10:00–23:00</td>
+                  <td data-label="Bữa">Tối T6 01/01</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://maps.app.goo.gl/x8FAYVDaqGB1CUT18" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                </tr>
+                <tr id="pick-loankim">
+                  <td data-label="Quán ăn"><strong>Bánh Mì Chảo Loan Kim</strong></td>
+                  <td data-label="Địa chỉ">12 Phan Đăng Lưu, P.3</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.5★</span></td>
+                  <td data-label="Giờ mở">Sáng – trưa</td>
+                  <td data-label="Bữa">Sáng T7 02/01</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Mi+Chao+Loan+Kim+12+Phan+Dang+Luu+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
                 <tr>
-                  <td><strong>Bánh Mì Chảo Loan Kim</strong></td>
-                  <td>12 Phan Đăng Lưu, P.3</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.5★</span></td>
-                  <td>Sáng – trưa</td>
-                  <td>Sáng Ngày 2</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Mi+Chao+Loan+Kim+12+Phan+Dang+Luu+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                  <td data-label="Quán ăn"><strong>Hàu né Tâm Nguyễn</strong></td>
+                  <td data-label="Địa chỉ">04 Lê Lợi, P.1 (đã dời)</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.5★</span></td>
+                  <td data-label="Giờ mở" class="td-num">09:00–22:00</td>
+                  <td data-label="Bữa">Trưa T7 02/01</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://maps.app.goo.gl/7gyyCJhD52hgQTac7" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
                 <tr>
-                  <td><strong>Hàu né Tâm Nguyễn</strong></td>
-                  <td>04 Lê Lợi, P.1 (đã dời)</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.5★</span></td>
-                  <td class="td-num">09:00–22:00</td>
-                  <td>Trưa Ngày 2</td>
-                  <td><a class="map-link" href="https://maps.app.goo.gl/7gyyCJhD52hgQTac7" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                  <td data-label="Quán ăn"><strong>Ốc Tự Nhiên 2</strong></td>
+                  <td data-label="Địa chỉ">34 Trần Phú, P.1</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.2–4.3★</span></td>
+                  <td data-label="Giờ mở" class="td-num">10:00–23:00</td>
+                  <td data-label="Bữa">Tối T7 02/01</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Oc+Tu+Nhien+2+34+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                </tr>
+                <tr id="pick-cobaymau">
+                  <td data-label="Quán ăn"><strong>Bánh bèo Cô Bảy Màu</strong></td>
+                  <td data-label="Địa chỉ">8A Phan Chu Trinh, P.2</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.6★</span></td>
+                  <td data-label="Giờ mở" class="td-num">06:00–19:00</td>
+                  <td data-label="Bữa">Sáng CN 03/01</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+beo+Co+Bay+Mau+8A+Phan+Chu+Trinh+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
                 <tr>
-                  <td><strong>Ốc Tự Nhiên 2</strong></td>
-                  <td>34 Trần Phú, P.1</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.2–4.3★</span></td>
-                  <td class="td-num">10:00–23:00</td>
-                  <td>Tối T7 02/01</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Oc+Tu+Nhien+2+34+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
-                </tr>
-                <tr>
-                  <td><strong>Bánh bèo Cô Bảy Màu</strong></td>
-                  <td>8A Phan Chu Trinh, P.2</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.6★</span></td>
-                  <td class="td-num">06:00–19:00</td>
-                  <td>Sáng Ngày 3</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+beo+Co+Bay+Mau+8A+Phan+Chu+Trinh+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
-                </tr>
-                <tr>
-                  <td><strong>Bánh Canh Ghẹ Ốc Gái</strong></td>
-                  <td>Nguyễn Văn Linh, Phước Hiệp, Bà Rịa</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.0★+</span></td>
-                  <td>Trưa – chiều</td>
-                  <td>Trưa Ngày 3</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Canh+Ghe+Oc+Gai+Nguyen+Van+Linh+Ba+Ria" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                  <td data-label="Quán ăn"><strong>Bánh Canh Ghẹ Ốc Gái</strong></td>
+                  <td data-label="Địa chỉ">Nguyễn Văn Linh, Phước Hiệp, Bà Rịa</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.0★+</span></td>
+                  <td data-label="Giờ mở">Trưa – chiều</td>
+                  <td data-label="Bữa">Trưa CN 03/01</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Canh+Ghe+Oc+Gai+Nguyen+Van+Linh+Ba+Ria" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
               </tbody>
             </table>
@@ -1721,141 +2405,141 @@
                 </tr>
               </thead>
               <tbody>
-                <tr>
-                  <td>Lẩu cá đuối (Tối T6)</td>
-                  <td><strong>Lẩu cá đuối 66</strong></td>
-                  <td>47 Nguyễn Trường Tộ, P.3</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.2★</span></td>
-                  <td>Quán lâu đời 15–20 năm, 2 tầng rộng, có gan cá đuối béo ngậy (200k–260k/nồi; SĐT <a href="tel:0796478468">0796 478 468</a>)</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Ca+Duoi+66+47+Nguyen+Truong+To+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-lau66">
+                  <td data-label="Nhóm">Lẩu cá đuối (Tối T6)</td>
+                  <td data-label="Địa điểm"><strong>Lẩu cá đuối 66</strong></td>
+                  <td data-label="Địa chỉ">47 Nguyễn Trường Tộ, P.3</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.2★</span></td>
+                  <td data-label="Ghi chú">Quán lâu đời 15–20 năm, 2 tầng rộng, có gan cá đuối béo ngậy (200k–260k/nồi; SĐT <a href="tel:0796478468">0796 478 468</a>)</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Ca+Duoi+66+47+Nguyen+Truong+To+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Lẩu cá đuối (Tối T6)</td>
-                  <td><strong>Lẩu cá đuối Khê</strong></td>
-                  <td>36/1 Trần Hưng Đạo, P.1</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.5–4.8★</span></td>
-                  <td>Không gian sạch đẹp, cá xử lý kỹ không tanh (229k–300k/nồi; tối 17:00–21:30; SĐT <a href="tel:0346330686">0346 330 686</a> / <a href="tel:0856456565">0856 45 6565</a>)</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Ca+Duoi+Khe+36+Tran+Hung+Dao+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-khe">
+                  <td data-label="Nhóm">Lẩu cá đuối (Tối T6)</td>
+                  <td data-label="Địa điểm"><strong>Lẩu cá đuối Khê</strong></td>
+                  <td data-label="Địa chỉ">36/1 Trần Hưng Đạo, P.1</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.5–4.8★</span></td>
+                  <td data-label="Ghi chú">Không gian sạch đẹp, cá xử lý kỹ không tanh (229k–300k/nồi; tối 17:00–21:30; SĐT <a href="tel:0346330686">0346 330 686</a> / <a href="tel:0856456565">0856 45 6565</a>)</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Ca+Duoi+Khe+36+Tran+Hung+Dao+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Lẩu cá đuối (Tối T6)</td>
-                  <td><strong>Lẩu cá đuối Bà Sáu</strong></td>
-                  <td>72 Nguyễn Trường Tộ, P.3 / 158 Hạ Long, P.2</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.0–4.2★</span></td>
-                  <td>Sân vườn rộng rãi, CS Hạ Long có view biển (189k–330k/nồi; SĐT <a href="tel:0704733076">0704 733 076</a> / <a href="tel:0793800586">0793 800 586</a>)</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Ca+Duoi+Ba+Sau+72+Nguyen+Truong+To+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-basau">
+                  <td data-label="Nhóm">Lẩu cá đuối (Tối T6)</td>
+                  <td data-label="Địa điểm"><strong>Lẩu cá đuối Bà Sáu</strong></td>
+                  <td data-label="Địa chỉ">72 Nguyễn Trường Tộ, P.3 / 158 Hạ Long, P.2</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.0–4.2★</span></td>
+                  <td data-label="Ghi chú">Sân vườn rộng rãi, CS Hạ Long có view biển (189k–330k/nồi; SĐT <a href="tel:0704733076">0704 733 076</a> / <a href="tel:0793800586">0793 800 586</a>)</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Ca+Duoi+Ba+Sau+72+Nguyen+Truong+To+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Lẩu cá đuối (Tối T6)</td>
-                  <td><strong>Lẩu cá đuối Cô Hồng</strong></td>
-                  <td>18 Hùng Vương, P.4</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.0–4.4★</span></td>
-                  <td>Quán gia đình bình dân, giá mềm (~150k–250k/nồi; mở 10:00–21:00/22:00)</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Ca+Duoi+Co+Hong+18+Hung+Vuong+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-cohong">
+                  <td data-label="Nhóm">Lẩu cá đuối (Tối T6)</td>
+                  <td data-label="Địa điểm"><strong>Lẩu cá đuối Cô Hồng</strong></td>
+                  <td data-label="Địa chỉ">18 Hùng Vương, P.4</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.0–4.4★</span></td>
+                  <td data-label="Ghi chú">Quán gia đình bình dân, giá mềm (~150k–250k/nồi; mở 10:00–21:00/22:00)</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Ca+Duoi+Co+Hong+18+Hung+Vuong+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Ăn sáng</td>
-                  <td><strong>Phở Phúc Hưng</strong></td>
-                  <td>82 Hùng Vương, P.4</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.0–4.3★</span></td>
-                  <td>Đổi bữa sáng sang món nước nóng dễ ăn</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Pho+Phuc+Hung+82+Hung+Vuong+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-phuchung">
+                  <td data-label="Nhóm">Ăn sáng</td>
+                  <td data-label="Địa điểm"><strong>Phở Phúc Hưng</strong></td>
+                  <td data-label="Địa chỉ">82 Hùng Vương, P.4</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.0–4.3★</span></td>
+                  <td data-label="Ghi chú">Đổi bữa sáng sang món nước nóng dễ ăn</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Pho+Phuc+Hung+82+Hung+Vuong+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Ăn sáng</td>
-                  <td><strong>Bún Bò Hương Giang</strong></td>
-                  <td>9 Lê Văn Lộc, P.9</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.0★</span></td>
-                  <td>Đổi bữa sáng bún bò Huế đậm đà, có tóp mỡ chưng ớt</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bun+Bo+Huong+Giang+9+Le+Van+Loc+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-huonggiang">
+                  <td data-label="Nhóm">Ăn sáng</td>
+                  <td data-label="Địa điểm"><strong>Bún Bò Hương Giang</strong></td>
+                  <td data-label="Địa chỉ">9 Lê Văn Lộc, P.9</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.0★</span></td>
+                  <td data-label="Ghi chú">Đổi bữa sáng bún bò Huế đậm đà, có tóp mỡ chưng ớt</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bun+Bo+Huong+Giang+9+Le+Van+Loc+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Ăn sáng / Brunch</td>
-                  <td><strong>Bánh Khọt Bà Hai</strong></td>
-                  <td>42 Trần Đồng, P.3</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.0★</span></td>
-                  <td>Thay thế Cây Xoài nếu muốn thử bánh khọt truyền thống ráo dầu</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Khot+Ba+Hai+42+Tran+Dong+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-bahai">
+                  <td data-label="Nhóm">Ăn sáng / Brunch</td>
+                  <td data-label="Địa điểm"><strong>Bánh Khọt Bà Hai</strong></td>
+                  <td data-label="Địa chỉ">42 Trần Đồng, P.3</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.0★</span></td>
+                  <td data-label="Ghi chú">Thay thế Cây Xoài nếu muốn thử bánh khọt truyền thống ráo dầu</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banh+Khot+Ba+Hai+42+Tran+Dong+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Ăn trưa</td>
-                  <td><strong>Cơm niêu Đất Việt</strong></td>
-                  <td>59 Ngô Đức Kế, P.7</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.1★</span></td>
-                  <td>Thay bữa trưa bằng cơm gia đình rộng rãi, thoáng mát</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Com+Nieu+Dat+Viet+59+Ngo+Duc+Ke+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-datviet">
+                  <td data-label="Nhóm">Ăn trưa</td>
+                  <td data-label="Địa điểm"><strong>Cơm niêu Đất Việt</strong></td>
+                  <td data-label="Địa chỉ">59 Ngô Đức Kế, P.7</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.1★</span></td>
+                  <td data-label="Ghi chú">Thay bữa trưa bằng cơm gia đình rộng rãi, thoáng mát</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Com+Nieu+Dat+Viet+59+Ngo+Duc+Ke+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Hải sản ngon bổ rẻ</td>
-                  <td><strong>Hải sản Hùng Chi</strong></td>
-                  <td>F19 Ông Ích Khiêm, P.6</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.0–4.3★</span></td>
-                  <td>Chủ quán đi ghe đánh bắt trực tiếp, rất tươi &amp; giá mềm chuẩn local (08:00–22:00; SĐT <a href="tel:0905965556">0905 965 556</a>)</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hai+San+Hung+Chi+F19+Ong+Ich+Khiem+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-hungchi">
+                  <td data-label="Nhóm">Hải sản ngon bổ rẻ</td>
+                  <td data-label="Địa điểm"><strong>Hải sản Hùng Chi</strong></td>
+                  <td data-label="Địa chỉ">F19 Ông Ích Khiêm, P.6</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.0–4.3★</span></td>
+                  <td data-label="Ghi chú">Chủ quán đi ghe đánh bắt trực tiếp, rất tươi &amp; giá mềm chuẩn local (08:00–22:00; SĐT <a href="tel:0905965556">0905 965 556</a>)</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hai+San+Hung+Chi+F19+Ong+Ich+Khiem+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Hải sản ngon bổ rẻ</td>
-                  <td><strong>Ốc Thiên Nhiên</strong></td>
-                  <td>60 Võ Thị Sáu, P.2</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.1–4.2★</span></td>
-                  <td>Gần Helen Hotel (~3 phút), bình dân, lên món nhanh (10:00–23:00)</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Oc+Thien+Nhien+60+Vo+Thi+Sau+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-thiennhien">
+                  <td data-label="Nhóm">Hải sản ngon bổ rẻ</td>
+                  <td data-label="Địa điểm"><strong>Ốc Thiên Nhiên</strong></td>
+                  <td data-label="Địa chỉ">60 Võ Thị Sáu, P.2</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.1–4.2★</span></td>
+                  <td data-label="Ghi chú">Gần Helen Hotel (~3 phút), bình dân, lên món nhanh (10:00–23:00)</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Oc+Thien+Nhien+60+Vo+Thi+Sau+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Hải sản ngon bổ rẻ</td>
-                  <td><strong>Quán Nướng Cô Nên</strong></td>
-                  <td>20 Trần Phú, P.1</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.0–4.2★</span></td>
-                  <td>Bạch tuộc nướng, mực trứng chiên mắm view Bãi Trước ngắm hoàng hôn (100k–245k/món)</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Quan+Nuong+Co+Nen+20+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-conen">
+                  <td data-label="Nhóm">Hải sản ngon bổ rẻ</td>
+                  <td data-label="Địa điểm"><strong>Quán Nướng Cô Nên</strong></td>
+                  <td data-label="Địa chỉ">20 Trần Phú, P.1</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.0–4.2★</span></td>
+                  <td data-label="Ghi chú">Bạch tuộc nướng, mực trứng chiên mắm view Bãi Trước ngắm hoàng hôn (100k–245k/món)</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Quan+Nuong+Co+Nen+20+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Hải sản ngon bổ rẻ</td>
-                  <td><strong>Ốc Năm Tầng</strong></td>
-                  <td>11G2 Nguyễn Thái Học, P.7</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.1–4.3★</span></td>
-                  <td>Quán ốc vỉa hè chuẩn local bình dân 45k–65k/món (ốc len xào dừa, càng cúm rang me)</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Oc+Nam+Tang+11G2+Nguyen+Thai+Hoc+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-namtang">
+                  <td data-label="Nhóm">Hải sản ngon bổ rẻ</td>
+                  <td data-label="Địa điểm"><strong>Ốc Năm Tầng</strong></td>
+                  <td data-label="Địa chỉ">11G2 Nguyễn Thái Học, P.7</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.1–4.3★</span></td>
+                  <td data-label="Ghi chú">Quán ốc vỉa hè chuẩn local bình dân 45k–65k/món (ốc len xào dừa, càng cúm rang me)</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Oc+Nam+Tang+11G2+Nguyen+Thai+Hoc+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Lẩu khác</td>
-                  <td><strong>Lẩu Mắm Sóc Nâu</strong></td>
-                  <td>213/12A Lê Hồng Phong</td>
-                  <td class="td-num"><span class="badge badge-rating">&gt;4.0★</span></td>
-                  <td>Lẩu mắm miền Tây lâu năm (&gt;26 năm), rất nhiều rau tươi (220k–350k/nồi)</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Mam+Soc+Nau+213+Le+Hong+Phong+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-socnau">
+                  <td data-label="Nhóm">Lẩu khác</td>
+                  <td data-label="Địa điểm"><strong>Lẩu Mắm Sóc Nâu</strong></td>
+                  <td data-label="Địa chỉ">213/12A Lê Hồng Phong</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">&gt;4.0★</span></td>
+                  <td data-label="Ghi chú">Lẩu mắm miền Tây lâu năm (&gt;26 năm), rất nhiều rau tươi (220k–350k/nồi)</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Mam+Soc+Nau+213+Le+Hong+Phong+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Lẩu khác</td>
-                  <td><strong>Lẩu bò 69 (CS gốc)</strong></td>
-                  <td>93 Lê Lai, P.1</td>
-                  <td class="td-num"><span class="badge badge-rating">~4.0–4.2★</span></td>
-                  <td>Muốn ăn lẩu bò nóng buổi tối thay vì hải sản</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Bo+69+93+Le+Lai+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-laubo69">
+                  <td data-label="Nhóm">Lẩu khác</td>
+                  <td data-label="Địa điểm"><strong>Lẩu bò 69 (CS gốc)</strong></td>
+                  <td data-label="Địa chỉ">93 Lê Lai, P.1</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">~4.0–4.2★</span></td>
+                  <td data-label="Ghi chú">Muốn ăn lẩu bò nóng buổi tối thay vì hải sản</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lau+Bo+69+93+Le+Lai+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Bình minh</td>
-                  <td><strong>Đồi Con Heo</strong></td>
-                  <td>Hẻm 222 Phan Chu Trinh, P.2</td>
-                  <td class="td-num"><span class="badge badge-cat">Miễn phí</span></td>
-                  <td>Góc nhìn toàn cảnh Bãi Sau trên cao nếu vững tay lái đường dốc sỏi</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Doi+Con+Heo+Hem+222+Phan+Chu+Trinh+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-doiconheo">
+                  <td data-label="Nhóm">Bình minh</td>
+                  <td data-label="Địa điểm"><strong>Đồi Con Heo</strong></td>
+                  <td data-label="Địa chỉ">Hẻm 222 Phan Chu Trinh, P.2</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-cat">Miễn phí</span></td>
+                  <td data-label="Ghi chú">Góc nhìn toàn cảnh Bãi Sau trên cao nếu vững tay lái đường dốc sỏi</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Doi+Con+Heo+Hem+222+Phan+Chu+Trinh+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Café biển giá mềm</td>
-                  <td><strong>Sea &amp; Sun</strong></td>
-                  <td>47 Trần Phú, P.5</td>
-                  <td class="td-num"><span class="badge badge-rating">&gt;4.2★</span></td>
-                  <td>Tone gỗ ấm sát biển, ngắm hoàng hôn rất chill, giá chỉ 30k–50k/ly</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sea+and+Sun+Coffee+47+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-seasun">
+                  <td data-label="Nhóm">Café biển giá mềm</td>
+                  <td data-label="Địa điểm"><strong>Sea &amp; Sun</strong></td>
+                  <td data-label="Địa chỉ">47 Trần Phú, P.5</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">&gt;4.2★</span></td>
+                  <td data-label="Ghi chú">Tone gỗ ấm sát biển, ngắm hoàng hôn rất chill, giá chỉ 30k–50k/ly</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sea+and+Sun+Coffee+47+Tran+Phu+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
-                <tr>
-                  <td>Café biển giá mềm</td>
-                  <td><strong>Jolie Mod Coffee</strong></td>
-                  <td>150 Hạ Long, P.2</td>
-                  <td class="td-num"><span class="badge badge-rating">&gt;4.2★</span></td>
-                  <td>View biển trực diện, tối lên đèn đẹp, giá cực mềm 20k–50k/ly</td>
-                  <td><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jolie+Mod+Coffee+150+Ha+Long+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
+                <tr id="bk-joliemod">
+                  <td data-label="Nhóm">Café biển giá mềm</td>
+                  <td data-label="Địa điểm"><strong>Jolie Mod Coffee</strong></td>
+                  <td data-label="Địa chỉ">150 Hạ Long, P.2</td>
+                  <td data-label="Đánh giá" class="td-num"><span class="badge badge-rating">&gt;4.2★</span></td>
+                  <td data-label="Ghi chú">View biển trực diện, tối lên đèn đẹp, giá cực mềm 20k–50k/ly</td>
+                  <td data-label="Bản đồ"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jolie+Mod+Coffee+150+Ha+Long+Vung+Tau" target="_blank" rel="noopener noreferrer">Mở Maps</a></td>
                 </tr>
               </tbody>
             </table>
@@ -1875,39 +2559,39 @@
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Hàu né Tâm Nguyễn</strong></td>
-                  <td><span class="badge badge-sun">Đổi địa chỉ</span></td>
-                  <td>Danh sách cũ ghi số 3 Hoàng Diệu, P.1; thực tế quán đã chuyển về <strong>04 Lê Lợi, P.1</strong>.</td>
+                  <td data-label="Quán"><strong>Hàu né Tâm Nguyễn</strong></td>
+                  <td data-label="Phân loại"><span class="badge badge-sun">Đổi địa chỉ</span></td>
+                  <td data-label="Lý do">Danh sách cũ ghi số 3 Hoàng Diệu, P.1; thực tế quán đã chuyển về <strong>04 Lê Lợi, P.1</strong>.</td>
                 </tr>
                 <tr>
-                  <td><strong>Quán Gành Hào (số 3 Trần Phú)</strong></td>
-                  <td><span class="badge badge-warn">Nhà hàng cao cấp</span></td>
-                  <td>Phân khúc nhà hàng cao cấp — đã loại theo tiêu chí quán bình dân (ngoài ra danh sách cũ ghi P.2, đúng là P.5).</td>
+                  <td data-label="Quán"><strong>Quán Gành Hào (số 3 Trần Phú)</strong></td>
+                  <td data-label="Phân loại"><span class="badge badge-warn">Nhà hàng cao cấp</span></td>
+                  <td data-label="Lý do">Phân khúc nhà hàng cao cấp — đã loại theo tiêu chí quán bình dân (ngoài ra danh sách cũ ghi P.2, đúng là P.5).</td>
                 </tr>
                 <tr>
-                  <td><strong>Cơm tấm Hậu</strong></td>
-                  <td><span class="badge badge-sun">Sửa số nhà</span></td>
-                  <td>Danh sách cũ ghi 140 Nam Kỳ Khởi Nghĩa; địa chỉ thực tế trên Maps là <strong>240 Nam Kỳ Khởi Nghĩa, P. Thắng Tam</strong>.</td>
+                  <td data-label="Quán"><strong>Cơm tấm Hậu</strong></td>
+                  <td data-label="Phân loại"><span class="badge badge-sun">Sửa số nhà</span></td>
+                  <td data-label="Lý do">Danh sách cũ ghi 140 Nam Kỳ Khởi Nghĩa; địa chỉ thực tế trên Maps là <strong>240 Nam Kỳ Khởi Nghĩa, P. Thắng Tam</strong>.</td>
                 </tr>
                 <tr>
-                  <td><strong>Lẩu cá đuối Hoàng Minh</strong></td>
-                  <td><span class="badge badge-warn">~3.7★</span></td>
-                  <td>44 Trương Công Định; dưới 4.0★. Nên đổi sang Lẩu cá đuối 66 (~4.2★), Khê (~4.5★) hoặc Cô Hồng (~4.0–4.4★).</td>
+                  <td data-label="Quán"><strong>Lẩu cá đuối Hoàng Minh</strong></td>
+                  <td data-label="Phân loại"><span class="badge badge-warn">~3.7★</span></td>
+                  <td data-label="Lý do">44 Trương Công Định; dưới 4.0★. Nên đổi sang Lẩu 100k (~4.4–4.6★), Lẩu cá đuối 66 (~4.2★), Khê (~4.5★) hoặc Cô Hồng (~4.0–4.4★).</td>
                 </tr>
                 <tr>
-                  <td><strong>Gà nướng Cô Ba</strong></td>
-                  <td><span class="badge badge-warn">~3.2–3.6★</span></td>
-                  <td>Hẻm 444 Trần Phú; điểm đánh giá thấp và đường hẻm núi khá khuất nên đã lọc bỏ.</td>
+                  <td data-label="Quán"><strong>Gà nướng Cô Ba</strong></td>
+                  <td data-label="Phân loại"><span class="badge badge-warn">~3.2–3.6★</span></td>
+                  <td data-label="Lý do">Hẻm 444 Trần Phú; điểm đánh giá thấp và đường hẻm núi khá khuất nên đã lọc bỏ.</td>
                 </tr>
                 <tr>
-                  <td><strong>Bò nướng lá lốt 72 Hùng Vương</strong></td>
-                  <td><span class="badge badge-warn">~3.3★</span></td>
-                  <td>Điểm trung bình ghi nhận thấp trên một số nền tảng Maps nên không đưa vào lịch chính.</td>
+                  <td data-label="Quán"><strong>Bò nướng lá lốt 72 Hùng Vương</strong></td>
+                  <td data-label="Phân loại"><span class="badge badge-warn">~3.3★</span></td>
+                  <td data-label="Lý do">Điểm trung bình ghi nhận thấp trên một số nền tảng Maps nên không đưa vào lịch chính.</td>
                 </tr>
                 <tr>
-                  <td><strong>Móm Hí BBQ</strong></td>
-                  <td><span class="badge badge-warn">Không có ở VT</span></td>
-                  <td>Thương hiệu chính gốc ở Hồ Thị Kỷ (TP.HCM), không tìm thấy cơ sở chuẩn tại Vũng Tàu.</td>
+                  <td data-label="Quán"><strong>Móm Hí BBQ</strong></td>
+                  <td data-label="Phân loại"><span class="badge badge-warn">Không có ở VT</span></td>
+                  <td data-label="Lý do">Thương hiệu chính gốc ở Hồ Thị Kỷ (TP.HCM), không tìm thấy cơ sở chuẩn tại Vũng Tàu.</td>
                 </tr>
               </tbody>
             </table>
@@ -1916,12 +2600,11 @@
       </div>
     </section>
 
-    <!-- SEASIDE CAFES -->
+    <!-- BUDGET SEASIDE CAFES -->
     <section class="section" id="cafe-bien">
       <div class="wrap">
         <div class="section-head">
           <h2>Café view biển giá vừa phải và điểm ăn vặt gợi ý</h2>
-          <p class="section-desc">Các điểm dừng chân view đẹp, đánh giá từ 4.0 sao trở lên và có mức giá nước dễ chịu cho nhóm 2 người (chỉ khoảng 20k – 79k/ly).</p>
         </div>
 
         <div class="cafe-grid">
@@ -1930,7 +2613,7 @@
               <h3>SOHO Coffee</h3>
               <span class="badge badge-rating">~4.6★</span>
             </div>
-            <p class="cafe-info">66 Hạ Long, P.2</p>
+            <p class="cafe-info"><svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>66 Hạ Long, P.2</p>
             <p class="cafe-desc">Tông trắng và xanh Địa Trung Hải, máy lạnh mát, nhìn thẳng ra Bãi Trước. Hợp tránh nắng trưa Ngày 1.</p>
             <div class="cafe-foot">
               <span>35k – 75k/ly</span>
@@ -1943,7 +2626,7 @@
               <h3>Lightroom Coffee Studio</h3>
               <span class="badge badge-rating">~4.4–4.5★</span>
             </div>
-            <p class="cafe-info">Số 2 / hẻm 23 Hải Đăng, P.2</p>
+            <p class="cafe-info"><svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>Số 2 / hẻm 23 Hải Đăng, P.2</p>
             <p class="cafe-desc">Nằm trên sườn Núi Nhỏ, không gian mở nhiều cây xanh, bao quát toàn cảnh Bãi Trước từ trên cao.</p>
             <div class="cafe-foot">
               <span>30k – 60k/ly | 07:00 – 23:00</span>
@@ -1951,12 +2634,12 @@
             </div>
           </article>
 
-          <article class="cafe-card">
+          <article class="cafe-card" id="cafe-oasis">
             <div class="cafe-card-head">
               <h3>OASIS SEA Coffee &amp; Tea</h3>
               <span class="badge badge-rating">~4.2★</span>
             </div>
-            <p class="cafe-info">1A Trần Phú, P.1</p>
+            <p class="cafe-info"><svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>1A Trần Phú, P.1</p>
             <p class="cafe-desc">Tổ hợp ốc đảo xanh sát biển nhiều góc chụp ảnh, mở xuyên đêm 24/7. Chốt cho buổi tối Ngày 2.</p>
             <div class="cafe-foot">
               <span>39k – 79k/ly | 24/7</span>
@@ -1964,12 +2647,12 @@
             </div>
           </article>
 
-          <article class="cafe-card">
+          <article class="cafe-card" id="cafe-ocap">
             <div class="cafe-card-head">
               <h3>Cà phê Ô Cấp</h3>
               <span class="badge badge-rating">&gt;4.2★</span>
             </div>
-            <p class="cafe-info">90A Hạ Long, P.2</p>
+            <p class="cafe-info"><svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>90A Hạ Long, P.2</p>
             <p class="cafe-desc">Quán bậc thang lâu đời bám sườn đồi hướng thẳng ra biển, nhiều bóng mát. Chốt cho sáng Ngày 3.</p>
             <div class="cafe-foot">
               <span>30k – 50k/ly</span>
@@ -1982,7 +2665,7 @@
               <h3>Sea &amp; Sun</h3>
               <span class="badge badge-rating">&gt;4.2★</span>
             </div>
-            <p class="cafe-info">47 Trần Phú, P.5</p>
+            <p class="cafe-info"><svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>47 Trần Phú, P.5</p>
             <p class="cafe-desc">Tone gỗ vàng ấm áp sát biển, nhiều tầng mở đón gió tự nhiên, ngắm hoàng hôn rất đẹp mà giá rẻ.</p>
             <div class="cafe-foot">
               <span>30k – 50k/ly</span>
@@ -1995,7 +2678,7 @@
               <h3>Nali Beach</h3>
               <span class="badge badge-rating">~4.0★</span>
             </div>
-            <p class="cafe-info">39 / 192 Trần Phú, P.5</p>
+            <p class="cafe-info"><svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>39 / 192 Trần Phú, P.5</p>
             <p class="cafe-desc">Quán gỗ tông ấm nằm sát mép biển khu Bãi Dâu, thuận đường ghé ngắm nắng chiều trước bữa tối ở Ốc Tự Nhiên 2.</p>
             <div class="cafe-foot">
               <span>35k – 60k/ly | 07:00 – 22:30</span>
@@ -2008,7 +2691,7 @@
               <h3>Yaourt Cô Tiên</h3>
               <span class="badge badge-rating">~4.0–4.5★</span>
             </div>
-            <p class="cafe-info">36 Hải Đăng, P.2</p>
+            <p class="cafe-info"><svg class="pin-icon" aria-hidden="true"><use href="#ic-pin"/></svg>36 Hải Đăng, P.2</p>
             <p class="cafe-desc">Món ăn vặt quen thuộc trên đường lên Hải Đăng: yaourt dẻo mát lạnh và trứng lòng đào giá bình dân.</p>
             <div class="cafe-foot">
               <span>10k – 25k | 08:00 – 18:00</span>
@@ -2024,7 +2707,6 @@
       <div class="wrap">
         <div class="section-head">
           <h2>Checklist chuẩn bị</h2>
-          <p class="section-desc">Đánh dấu từng mục đã xong; trạng thái được lưu tự động ngay trên trình duyệt này.</p>
         </div>
 
         <div class="checklist-panel">
@@ -2069,6 +2751,8 @@
       <span>Điểm đánh giá Google Maps và giờ mở cửa mang tính tham khảo tại thời điểm lập kế hoạch; nên kiểm tra lại trên bản đồ trước khi khởi hành.</span>
     </div>
   </footer>
+
+  <button type="button" class="return-pill print-hide" id="return-btn" hidden>↩ Quay lại chỗ vừa xem</button>
 
   <script>
     (function () {
@@ -2194,7 +2878,385 @@
         });
       }
 
-      // 4. Print / Save PDF button
+      // 4. Backup jump chips with auto tab switching & return pill
+      const returnBtn = document.getElementById('return-btn');
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let lastStopEl = null;
+      let highlightEl = null;
+      let highlightTimer = null;
+
+      function highlightTarget(el) {
+        if (highlightTimer) {
+          window.clearTimeout(highlightTimer);
+          highlightTimer = null;
+        }
+        if (highlightEl) {
+          highlightEl.classList.remove('is-target-highlight');
+        }
+        highlightEl = el;
+        void el.offsetWidth;
+        el.classList.add('is-target-highlight');
+        highlightTimer = window.setTimeout(function () {
+          el.classList.remove('is-target-highlight');
+          if (highlightEl === el) highlightEl = null;
+          highlightTimer = null;
+        }, 3000);
+      }
+
+      document.querySelectorAll('.backup-jump[data-jump]').forEach(function (link) {
+        link.addEventListener('click', function (event) {
+          const targetId = link.getAttribute('data-jump');
+          const target = targetId ? document.getElementById(targetId) : null;
+          if (!target) return;
+
+          event.preventDefault();
+          lastStopEl = link.closest('.stop');
+
+          const panel = target.closest('[role="tabpanel"]');
+          if (panel && panel.id) {
+            const tab = document.querySelector('[role="tab"][aria-controls="' + panel.id + '"]');
+            if (tab && tab.getAttribute('aria-selected') !== 'true') {
+              activateTab(tab, false);
+            }
+          }
+
+          window.requestAnimationFrame(function () {
+            target.scrollIntoView({
+              behavior: prefersReducedMotion ? 'auto' : 'smooth',
+              block: 'center'
+            });
+            highlightTarget(target);
+            if (returnBtn && lastStopEl) {
+              returnBtn.hidden = false;
+            }
+          });
+        });
+      });
+
+      if (returnBtn) {
+        returnBtn.addEventListener('click', function () {
+          if (!lastStopEl) {
+            returnBtn.hidden = true;
+            return;
+          }
+          const originDay = lastStopEl.closest('.day-section');
+          if (originDay && originDay.hidden && originDay.dataset.day) {
+            applyDayFilter(originDay.dataset.day);
+          }
+          const target = lastStopEl;
+          window.requestAnimationFrame(function () {
+            target.scrollIntoView({
+              behavior: prefersReducedMotion ? 'auto' : 'smooth',
+              block: 'center'
+            });
+            highlightTarget(target);
+          });
+          returnBtn.hidden = true;
+        });
+      }
+
+      // 5. Real-time schedule highlighting + preview mode
+      const liveDot = document.getElementById('live-dot');
+      const liveStatusText = document.getElementById('live-status-text');
+      const liveJumpBtn = document.getElementById('live-jump-btn');
+      const liveSimToggle = document.getElementById('live-sim-toggle');
+      const liveSimPanel = document.getElementById('live-sim-panel');
+      const simDaySelect = document.getElementById('sim-day');
+      const simTimeInput = document.getElementById('sim-time');
+      const simResetBtn = document.getElementById('sim-reset-btn');
+      const allStops = Array.from(document.querySelectorAll('.day-section .stop'));
+
+      const simState = {
+        active: false,
+        date: '2027-01-01',
+        minutes: 18 * 60 + 30
+      };
+      let liveTargetStop = null;
+
+      function pad2(n) {
+        return n < 10 ? '0' + n : String(n);
+      }
+
+      function parseMinutes(hhmm) {
+        if (!hhmm || hhmm.indexOf(':') === -1) return null;
+        const parts = hhmm.split(':');
+        const h = Number(parts[0]);
+        const m = Number(parts[1]);
+        if (!Number.isFinite(h) || !Number.isFinite(m)) return null;
+        return h * 60 + m;
+      }
+
+      function formatMinutes(total) {
+        const clamped = Math.max(0, Math.min(23 * 60 + 59, total));
+        return pad2(Math.floor(clamped / 60)) + ':' + pad2(clamped % 60);
+      }
+
+      function getEffectiveNow() {
+        if (simState.active) {
+          return {
+            dateStr: simState.date,
+            minutes: simState.minutes,
+            timeLabel: formatMinutes(simState.minutes),
+            isSim: true
+          };
+        }
+        const now = new Date();
+        const dateStr = now.getFullYear() + '-' + pad2(now.getMonth() + 1) + '-' + pad2(now.getDate());
+        const minutes = now.getHours() * 60 + now.getMinutes();
+        return {
+          dateStr: dateStr,
+          minutes: minutes,
+          timeLabel: formatMinutes(minutes),
+          isSim: false
+        };
+      }
+
+      function injectLiveBadge(stop, text, className) {
+        const top = stop.querySelector('.stop-top');
+        if (!top) return;
+        const badge = document.createElement('span');
+        badge.className = 'badge ' + className + ' js-live-badge';
+        badge.textContent = text;
+        top.appendChild(badge);
+      }
+
+      function setLiveStatus(dotClass, prefix, strongText, suffix) {
+        if (liveDot) {
+          liveDot.className = 'live-dot' + (dotClass ? ' ' + dotClass : '');
+        }
+        if (!liveStatusText) return;
+        liveStatusText.textContent = '';
+        if (prefix) {
+          liveStatusText.appendChild(document.createTextNode(prefix));
+        }
+        if (strongText) {
+          const strong = document.createElement('strong');
+          strong.textContent = strongText;
+          liveStatusText.appendChild(strong);
+        }
+        if (suffix) {
+          liveStatusText.appendChild(document.createTextNode(suffix));
+        }
+      }
+
+      function updateLiveSchedule() {
+        allStops.forEach(function (stop) {
+          stop.classList.remove('is-now', 'is-next', 'is-next-focus', 'is-past');
+        });
+        filterButtons.forEach(function (btn) {
+          btn.classList.remove('is-today-day');
+        });
+        document.querySelectorAll('.js-live-badge').forEach(function (el) {
+          el.remove();
+        });
+        liveTargetStop = null;
+
+        const now = getEffectiveNow();
+        const matchedDay = daySections.find(function (sec) {
+          return sec.dataset.date === now.dateStr;
+        });
+
+        if (!matchedDay) {
+          setLiveStatus(
+            '',
+            'Đang dùng giờ máy (' + now.timeLabel + ') · Tự tô màu vào 01/01 – 03/01/2027',
+            '',
+            ''
+          );
+          if (liveJumpBtn) liveJumpBtn.hidden = true;
+          return;
+        }
+
+        const dayNum = matchedDay.dataset.day;
+        filterButtons.forEach(function (btn) {
+          if (btn.dataset.filter === dayNum) {
+            btn.classList.add('is-today-day');
+          }
+        });
+
+        daySections.forEach(function (sec) {
+          if (sec.dataset.date && sec.dataset.date < now.dateStr) {
+            sec.querySelectorAll('.stop').forEach(function (stop) {
+              stop.classList.add('is-past');
+            });
+          }
+        });
+
+        const stops = Array.from(matchedDay.querySelectorAll('.stop'));
+        let activeStop = null;
+        let nextStop = null;
+
+        stops.forEach(function (stop) {
+          const start = parseMinutes(stop.dataset.start);
+          const end = parseMinutes(stop.dataset.end);
+          if (start === null || end === null) return;
+
+          if (now.minutes >= end) {
+            stop.classList.add('is-past');
+          } else if (now.minutes >= start && now.minutes < end) {
+            activeStop = stop;
+          } else if (now.minutes < start && !nextStop) {
+            nextStop = stop;
+          }
+        });
+
+        const simTag = now.isSim ? '[Xem thử] ' : '';
+        const dotCls = now.isSim ? 'is-sim' : 'is-active';
+
+        if (activeStop) {
+          activeStop.classList.add('is-now');
+          injectLiveBadge(activeStop, 'Đang diễn ra', 'badge-now');
+          if (nextStop) {
+            injectLiveBadge(nextStop, 'Tiếp theo', 'badge-next');
+          }
+          const h3 = activeStop.querySelector('h3');
+          const title = h3 ? h3.textContent.trim() : '';
+          setLiveStatus(dotCls, simTag + now.timeLabel + ' · Đang diễn ra: ', title, '');
+          liveTargetStop = activeStop;
+          if (liveJumpBtn) liveJumpBtn.hidden = false;
+        } else if (nextStop) {
+          const start = parseMinutes(nextStop.dataset.start);
+          const diff = start - now.minutes;
+          const label = diff <= 90 ? 'Sắp tới · còn ' + diff + ' phút' : 'Sắp tới · lúc ' + nextStop.dataset.start;
+          nextStop.classList.add('is-next', 'is-next-focus');
+          injectLiveBadge(nextStop, label, 'badge-next');
+          const h3 = nextStop.querySelector('h3');
+          const title = h3 ? h3.textContent.trim() : '';
+          setLiveStatus(dotCls, simTag + now.timeLabel + ' · ' + label + ': ', title, '');
+          liveTargetStop = nextStop;
+          if (liveJumpBtn) liveJumpBtn.hidden = false;
+        } else {
+          setLiveStatus(dotCls, simTag + now.timeLabel + ' · Đã xong lịch trình ngày này', '', '');
+          if (liveJumpBtn) liveJumpBtn.hidden = true;
+        }
+      }
+
+      function ensureDayVisibleForSim(dateStr) {
+        const matchedDay = daySections.find(function (sec) {
+          return sec.dataset.date === dateStr;
+        });
+        if (matchedDay && matchedDay.hidden && matchedDay.dataset.day) {
+          applyDayFilter(matchedDay.dataset.day);
+        }
+      }
+
+      function openSimMode(dateStr, timeStr) {
+        simState.active = true;
+        simState.date = dateStr;
+        const mins = parseMinutes(timeStr);
+        simState.minutes = mins !== null ? mins : 18 * 60 + 30;
+        if (simDaySelect) simDaySelect.value = simState.date;
+        if (simTimeInput) simTimeInput.value = formatMinutes(simState.minutes);
+        if (liveSimPanel) liveSimPanel.hidden = false;
+        if (liveSimToggle) liveSimToggle.setAttribute('aria-expanded', 'true');
+        ensureDayVisibleForSim(simState.date);
+        updateLiveSchedule();
+      }
+
+      function closeSimMode() {
+        simState.active = false;
+        if (liveSimPanel) liveSimPanel.hidden = true;
+        if (liveSimToggle) liveSimToggle.setAttribute('aria-expanded', 'false');
+        updateLiveSchedule();
+      }
+
+      if (liveJumpBtn) {
+        liveJumpBtn.addEventListener('click', function () {
+          if (!liveTargetStop) return;
+          const targetDay = liveTargetStop.closest('.day-section');
+          if (targetDay && targetDay.hidden && targetDay.dataset.day) {
+            applyDayFilter(targetDay.dataset.day);
+          }
+          const target = liveTargetStop;
+          window.requestAnimationFrame(function () {
+            target.scrollIntoView({
+              behavior: prefersReducedMotion ? 'auto' : 'smooth',
+              block: 'center'
+            });
+            highlightTarget(target);
+          });
+        });
+      }
+
+      if (liveSimToggle) {
+        liveSimToggle.addEventListener('click', function () {
+          if (simState.active) {
+            closeSimMode();
+            return;
+          }
+          const activeFilterBtn = filterButtons.find(function (btn) {
+            return btn.getAttribute('aria-pressed') === 'true';
+          });
+          let initDate = '2027-01-01';
+          if (activeFilterBtn && activeFilterBtn.dataset.filter !== 'all') {
+            const sec = daySections.find(function (s) {
+              return s.dataset.day === activeFilterBtn.dataset.filter;
+            });
+            if (sec && sec.dataset.date) initDate = sec.dataset.date;
+          }
+          const now = new Date();
+          const nowMins = now.getHours() * 60 + now.getMinutes();
+          const initTime = (nowMins >= 5 * 60 + 10 && nowMins <= 21 * 60 + 45)
+            ? formatMinutes(nowMins)
+            : '18:30';
+          openSimMode(initDate, initTime);
+        });
+      }
+
+      if (simDaySelect) {
+        simDaySelect.addEventListener('change', function () {
+          if (!simState.active) simState.active = true;
+          simState.date = simDaySelect.value;
+          ensureDayVisibleForSim(simState.date);
+          updateLiveSchedule();
+        });
+      }
+
+      if (simTimeInput) {
+        simTimeInput.addEventListener('input', function () {
+          const mins = parseMinutes(simTimeInput.value);
+          if (mins === null) return;
+          if (!simState.active) simState.active = true;
+          simState.minutes = mins;
+          updateLiveSchedule();
+        });
+      }
+
+      if (simResetBtn) {
+        simResetBtn.addEventListener('click', closeSimMode);
+      }
+
+      // Optional URL preview: ?sim=2027-01-01T18:30
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const simParam = params.get('sim');
+        if (simParam) {
+          const m = simParam.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})$/);
+          if (m) {
+            openSimMode(m[1], m[2]);
+          }
+        }
+      } catch (_err) {
+        // Ignore URLSearchParams errors on restricted contexts
+      }
+
+      if (!simState.active) {
+        updateLiveSchedule();
+      }
+
+      window.setInterval(function () {
+        if (!simState.active) {
+          updateLiveSchedule();
+        }
+      }, 30000);
+
+      document.addEventListener('visibilitychange', function () {
+        if (!document.hidden && !simState.active) {
+          updateLiveSchedule();
+        }
+      });
+
+      // 6. Print / Save PDF button
       const printBtn = document.getElementById('print-btn');
       if (printBtn) {
         printBtn.addEventListener('click', function () {
